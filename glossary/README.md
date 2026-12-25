@@ -6,7 +6,9 @@
 | --- | --- | --- | --- |
 | 資産 | Asset | 守る価値のある情報や機能 | [FUND-001](../handbook/00-fundamentals/FUND-001.md) |
 | 機密性・完全性・可用性 | Confidentiality, Integrity, Availability (CIA) | 誰に見えるか、不正な変更や破壊を防げるか、必要なときに使えるか | [FUND-001](../handbook/00-fundamentals/FUND-001.md) |
-| 主体 | Principal | 操作の権限を判断するときの人や処理 | [FUND-002](../handbook/00-fundamentals/README.md) |
+| 主体 | Principal | 操作を許すか判断する基準となる身元 | [FUND-002](../handbook/00-fundamentals/FUND-002.md) |
+| 実行主体 | Subject | 主体に与えられた権限で動く処理 | [FUND-002](../handbook/00-fundamentals/FUND-002.md) |
+| データフロー | Data flow | データが送り手から受け取り手へ移る経路 | [FUND-002](../handbook/00-fundamentals/FUND-002.md) |
 | 信頼境界 | Trust Boundary | データや相手を信用する前提が変わる場所 | [FUND-003](../handbook/00-fundamentals/README.md) |
 | 脅威 | Threat | 損害をもたらし得る事象や状況 | [FUND-004](../handbook/00-fundamentals/README.md) |
 | 脆弱性 | Vulnerability | 被害につながり得る弱点 | [FUND-004](../handbook/00-fundamentals/README.md) |
