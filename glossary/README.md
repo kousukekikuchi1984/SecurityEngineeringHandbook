@@ -1,0 +1,29 @@
+# 用語集の初期索引
+
+ここでは教科書内の表記を決めます。記事は未執筆で、リンクは定義を担当する章を指します。新語は日本語、英語の正式名と略語、短い意味、担当IDの順に登録します。別名は同じ行に併記し、意味が異なる場合は分野を添えて行を分けます。定義の変更時には利用箇所を検索し、担当記事の出典と一緒に確認します。
+
+| 用語 | 英語 | 本書での意味 | 担当 |
+| --- | --- | --- | --- |
+| 資産 | Asset | 守る価値のある情報や機能 | [FUND-001](../handbook/00-fundamentals/README.md) |
+| 機密性・完全性・可用性 | Confidentiality, Integrity, Availability (CIA) | 誰に見えるか、正しさを保てるか、必要なときに使えるか | [FUND-001](../handbook/00-fundamentals/README.md) |
+| 主体 | Principal | 操作の権限を判断するときの人や処理 | [FUND-002](../handbook/00-fundamentals/README.md) |
+| 信頼境界 | Trust Boundary | データや相手を信用する前提が変わる場所 | [FUND-003](../handbook/00-fundamentals/README.md) |
+| 脅威 | Threat | 損害をもたらし得る事象や状況 | [FUND-004](../handbook/00-fundamentals/README.md) |
+| 脆弱性 | Vulnerability | 被害につながり得る弱点 | [FUND-004](../handbook/00-fundamentals/README.md) |
+| リスク | Risk | 起こりやすさと影響から見た懸念の大きさ | [FUND-004](../handbook/00-fundamentals/README.md) |
+| 影響範囲 | Blast Radius | 一つの侵害が及び得る範囲 | [FUND-005](../handbook/00-fundamentals/README.md) |
+| 不変条件 | Security Invariant | どの許された状態でも守る条件 | [FUND-006](../handbook/00-fundamentals/README.md) |
+| 基本ソフト | Operating System (OS) | 実行と資源を管理するソフトウェア | [OS-001](../handbook/01-operating-systems/README.md) |
+| 名前解決 | Domain Name System (DNS) | 名前に対応する情報を引く仕組み | [NET-004](../handbook/02-networking/README.md) |
+| 通信路の保護 | Transport Layer Security (TLS) | 通信相手や通信内容を保護する仕組み | [CRYPTO-006](../handbook/03-cryptography/README.md) |
+| 認証 | Authentication | 名乗った主体かを確かめること | [IAM-001](../handbook/04-identity/README.md) |
+| 認可 | Authorization | 主体に操作を許すか決めること | [IAM-001](../handbook/04-identity/README.md) |
+| テナント | Tenant | サービス内で分離する企業などの単位 | [IAM-009](../handbook/04-identity/README.md) |
+| 呼び出し口 | Application Programming Interface (API) | 別の処理から機能を使うための取り決め | [API-010](../handbook/06-api-security/README.md) |
+| 遠隔コード実行 | Remote Code Execution (RCE) | 離れた場所からコードを実行できること | [API-006](../handbook/06-api-security/README.md) |
+| 権限管理 | Identity and Access Management (IAM) | 主体とアクセス権を管理する仕組み | [CLOUD-001](../handbook/08-cloud-security/README.md) |
+| 仮想ネットワーク | Virtual Private Cloud (VPC) | クラウド内の論理的なネットワーク区画 | [CLOUD-002](../handbook/08-cloud-security/README.md) |
+| 大規模言語モデル | Large Language Model (LLM) | 言語を処理するモデル | [AI-001](../handbook/13-ai-security/README.md) |
+| ツール連携 | Model Context Protocol (MCP) | 外部機能などを利用するための規約 | [AI-003](../handbook/13-ai-security/README.md) |
+
+[全体目次](../CURRICULUM.md)
