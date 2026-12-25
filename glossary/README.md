@@ -1,11 +1,11 @@
 # 用語集の初期索引
 
-ここでは教科書内の表記を決めます。記事は未執筆で、リンクは定義を担当する章を指します。新語は日本語、英語の正式名と略語、短い意味、担当IDの順に登録します。別名は同じ行に併記し、意味が異なる場合は分野を添えて行を分けます。定義の変更時には利用箇所を検索し、担当記事の出典と一緒に確認します。
+ここでは教科書内の表記を決めます。リンクは担当記事を指します。未執筆の場合は章の目次を開きます。新語は日本語、英語の正式名と略語、短い意味、担当IDの順に登録します。別名は同じ行に併記し、意味が異なる場合は分野を添えて行を分けます。定義の変更時には利用箇所を検索し、担当記事の出典と一緒に確認します。
 
 | 用語 | 英語 | 本書での意味 | 担当 |
 | --- | --- | --- | --- |
-| 資産 | Asset | 守る価値のある情報や機能 | [FUND-001](../handbook/00-fundamentals/README.md) |
-| 機密性・完全性・可用性 | Confidentiality, Integrity, Availability (CIA) | 誰に見えるか、正しさを保てるか、必要なときに使えるか | [FUND-001](../handbook/00-fundamentals/README.md) |
+| 資産 | Asset | 守る価値のある情報や機能 | [FUND-001](../handbook/00-fundamentals/FUND-001.md) |
+| 機密性・完全性・可用性 | Confidentiality, Integrity, Availability (CIA) | 誰に見えるか、不正な変更や破壊を防げるか、必要なときに使えるか | [FUND-001](../handbook/00-fundamentals/FUND-001.md) |
 | 主体 | Principal | 操作の権限を判断するときの人や処理 | [FUND-002](../handbook/00-fundamentals/README.md) |
 | 信頼境界 | Trust Boundary | データや相手を信用する前提が変わる場所 | [FUND-003](../handbook/00-fundamentals/README.md) |
 | 脅威 | Threat | 損害をもたらし得る事象や状況 | [FUND-004](../handbook/00-fundamentals/README.md) |
