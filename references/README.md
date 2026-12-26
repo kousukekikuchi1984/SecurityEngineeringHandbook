@@ -165,3 +165,17 @@
 | [IAM-007](../handbook/04-identity/IAM-007.md) | OpenID Connect、SAMLとSSO | [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html)、[OWASP SAML Security](https://cheatsheetseries.owasp.org/cheatsheets/SAML_Security_Cheat_Sheet.html) |
 | [IAM-008](../handbook/04-identity/IAM-008.md) | APIキー、サービスアカウント、ワークロードID | [OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)、[AWS IAM Best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
 | [IAM-009](../handbook/04-identity/IAM-009.md) | テナント所属と資源所有者 | [OWASP Multi-Tenant Security](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) |
+
+## [M6] 05 ブラウザとWeb
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [WEB-001](../handbook/05-web-security/WEB-001.md) | 同一オリジンポリシーとCORS | [MDN Same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy)、[MDN CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) |
+| [WEB-002](../handbook/05-web-security/WEB-002.md) | Cookie属性、LocalStorage、SessionStorage、キャッシュ | [OWASP Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)、[OWASP HTML5 Security](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html)、[RFC 9111](https://www.rfc-editor.org/rfc/rfc9111) |
+| [WEB-003](../handbook/05-web-security/WEB-003.md) | CSRFと自動送信される資格情報 | [OWASP CSRF Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html) |
+| [WEB-004](../handbook/05-web-security/WEB-004.md) | HTML注入、DOM、XSSと出力文脈 | [OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) |
+| [WEB-005](../handbook/05-web-security/WEB-005.md) | CSP、クリックジャッキング、HTTPセキュリティヘッダー | [OWASP CSP](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html) |
+| [WEB-006](../handbook/05-web-security/WEB-006.md) | オープンリダイレクトと戻り先 | [OWASP Redirects](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html) |
+| [WEB-007](../handbook/05-web-security/WEB-007.md) | アップロード、配信元、ダウンロード | [OWASP File Upload](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html)、[OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) |
