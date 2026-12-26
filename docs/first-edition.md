@@ -14,6 +14,18 @@
 
 [記事別確認表](review-index.md)には章のPRと記事へのリンクがあります。M1の図版は[構成A](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/24)、[構成B](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/25)、[構成C](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/26)、[構成D](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/27)、[構成E](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/28)の順です。M15では章を横断するリンクと用語を整え、図を15点追加しました。章別のPRと合わせて最終候補の本文も確認してください。
 
+## 技術解説を追加した102記事の読み方
+
+[記事別確認表](review-index.md)の第01〜15章に、原稿と技術解説の差分を分けて掲載しました。通読にはこの確認表と同じコミットの本文を使います。次の三例は、承認が一度だけ効く条件を違う範囲で扱います。
+
+| 対象 | 確認できること | 今回の検査で判断できないこと |
+| --- | --- | --- |
+| [API-007](../handbook/06-api-security/API-007.md) | TypeScriptの10件の試験で閲覧と承認を検査。承認の拒否時は行と通知予約を比較する | 複数プロセスでの競合、停止後の復元 |
+| [DATA-003](../handbook/07-data-security/DATA-003.md) | PostgreSQL 17のRead Committedで先行更新が確定した場合と取り消された場合を比較する | 説明用SQLは未実行。二接続での待機と更新件数、通知予約数は未確認 |
+| [ARCH-007](../handbook/11-security-architecture/ARCH-007.md) | Rustのコンパイル時に状態ごとの判定と、配送枠の有無で結果が変わることを検査する | 実際の外部受付と社内の記録が別々に確定する場合 |
+
+[総合演習の追加課題](../exercises/part-15.md)では、試行が照会先の確定範囲に含まれるかを確認します。外部受付の総数を一つに決められない理由と、結果が判明した後の処理を採点表の「再送判断」で確認してください。
+
 ## 初めて読む人の通読試験
 
 1. 対象コミットを記録します。[入口](../README.md)から構成Aと最初の二記事を開き、「誰の資格で保存先を読むか」を説明します。説明できなかった用語に印を付けます。
@@ -27,7 +39,7 @@
 
 - ネットワークや暗号の章は、根拠とした規格の版、更新状況、一般原理と製品の挙動の区別を確認する。
 - 企業別の閲覧例は、所属と権限が確認済みであることを前提とする。実際の認証やデータベース接続の検証は含まない。
-- Rustの状態モデルは三状態と三操作の送信可否を検査する。遅延、並行処理、配送回数は保証の対象外。
+- Rustの基本モデルは三状態と三操作の送信可否を検査する。拡張例では配送枠を一度だけ消費し、五操作までの列で二重送信を検査する。通信遅延や並行処理は扱わない。
 - 事例研究では、GitHubの報告内容と本書の設計例を照合する。図はGitHubの明色・暗色で読めるかを確認する。
 
 ### 判定の記録欄

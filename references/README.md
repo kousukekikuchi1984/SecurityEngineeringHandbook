@@ -115,7 +115,7 @@
 | --- | --- | --- |
 | [OS-001](../handbook/01-operating-systems/OS-001.md) | CPU、アドレス、スタックとヒープ | [OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf)、[Rust Book 4.1](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) |
 | [OS-002](../handbook/01-operating-systems/OS-002.md) | プロセス、スレッド、仮想メモリ | [Linux pthreads(7)](https://man7.org/linux/man-pages/man7/pthreads.7.html)、[OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) |
-| [OS-003](../handbook/01-operating-systems/OS-003.md) | ユーザー空間とシステムコール | [Linux syscalls(2)](https://man7.org/linux/man-pages/man2/syscalls.2.html)、[Linux path_resolution(7)](https://man7.org/linux/man-pages/man7/path_resolution.7.html) |
+| [OS-003](../handbook/01-operating-systems/OS-003.md) | ユーザー空間とシステムコール | [Linux syscalls(2)](https://man7.org/linux/man-pages/man2/syscalls.2.html)、[Linux path_resolution(7)](https://man7.org/linux/man-pages/man7/path_resolution.7.html)、[Linux open(2) DESCRIPTION](https://man7.org/linux/man-pages/man2/open.2.html) |
 | [OS-004](../handbook/01-operating-systems/OS-004.md) | 所有者、グループ、パーミッションとLinux Capabilities | [Linux capabilities(7)](https://man7.org/linux/man-pages/man7/capabilities.7.html)、[Linux path_resolution(7)](https://man7.org/linux/man-pages/man7/path_resolution.7.html) |
 | [OS-005](../handbook/01-operating-systems/OS-005.md) | 所有権、借用、unsafeの境界 | [Rust Book 4.1](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)、[Rust Book 20.1](https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html) |
 | [OS-006](../handbook/01-operating-systems/OS-006.md) | 並行更新と同期 | [Rust Book 16.3](https://doc.rust-lang.org/book/ch16-03-shared-state.html) |
@@ -133,7 +133,7 @@
 | [NET-002](../handbook/02-networking/NET-002.md) | IP、DHCP、ルーティング、NAT、ICMP | [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131)、[RFC 3022](https://www.rfc-editor.org/rfc/rfc3022)、[RFC 1122](https://www.rfc-editor.org/rfc/rfc1122) |
 | [NET-003](../handbook/02-networking/NET-003.md) | TCPとUDP、再送と順序 | [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293)、[RFC 768](https://www.rfc-editor.org/rfc/rfc768) |
 | [NET-004](../handbook/02-networking/NET-004.md) | DNSの問い合わせとキャッシュ | [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034) |
-| [NET-005](../handbook/02-networking/NET-005.md) | 要求、応答、ヘッダー、キャッシュ | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) |
+| [NET-005](../handbook/02-networking/NET-005.md) | 要求、応答、ヘッダー、キャッシュ | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110)、[RFC 9111 §5.2.2.5](https://www.rfc-editor.org/rfc/rfc9111.html) |
 | [NET-006](../handbook/02-networking/NET-006.md) | プロキシ、リバースプロキシ、負荷分散とHTTPS | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
 | [NET-007](../handbook/02-networking/NET-007.md) | HTTP/2、HTTP/3、QUIC | [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113)、[RFC 9114](https://www.rfc-editor.org/rfc/rfc9114) |
 | [NET-008](../handbook/02-networking/NET-008.md) | 盗聴、改ざん、なりすましとFirewall、VPN、分割 | [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
