@@ -21,7 +21,7 @@
 
 ## 01 コンピュータとOS
 
-[目次](../handbook/01-operating-systems/README.md) · [資料](../references/README.md#part-1) · [演習](../exercises/part-1.md) · [PR #31](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/31)
+[目次](../handbook/01-operating-systems/README.md) · [資料](../references/README.md#part-1) · [演習](../exercises/part-1.md) · [原稿 #31](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/31) · [技術解説 #63](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/63)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -35,7 +35,7 @@
 
 ## 02 通信経路とネットワーク
 
-[目次](../handbook/02-networking/README.md) · [資料](../references/README.md#part-2) · [演習](../exercises/part-2.md) · [PR #33](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/33)
+[目次](../handbook/02-networking/README.md) · [資料](../references/README.md#part-2) · [演習](../exercises/part-2.md) · [原稿 #33](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/33) · [技術解説 #65](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/65)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@
 
 ## 03 暗号技術の使い方
 
-[目次](../handbook/03-cryptography/README.md) · [資料](../references/README.md#part-3) · [演習](../exercises/part-3.md) · [PR #35](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/35)
+[目次](../handbook/03-cryptography/README.md) · [資料](../references/README.md#part-3) · [演習](../exercises/part-3.md) · [原稿 #35](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/35) · [技術解説 #67](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/67)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -66,7 +66,7 @@
 
 ## 04 主体とアクセス管理
 
-[目次](../handbook/04-identity/README.md) · [資料](../references/README.md#part-4) · [演習](../exercises/part-4.md) · [PR #37](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/37)
+[目次](../handbook/04-identity/README.md) · [資料](../references/README.md#part-4) · [演習](../exercises/part-4.md) · [原稿 #37](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/37) · [技術解説 #69](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/69)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -82,7 +82,7 @@
 
 ## 05 ブラウザとWeb
 
-[目次](../handbook/05-web-security/README.md) · [資料](../references/README.md#part-5) · [演習](../exercises/part-5.md) · [PR #39](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/39)
+[目次](../handbook/05-web-security/README.md) · [資料](../references/README.md#part-5) · [演習](../exercises/part-5.md) · [原稿 #39](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/39) · [技術解説 #71](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/71)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -96,7 +96,7 @@
 
 ## 06 アプリケーションとAPI
 
-[目次](../handbook/06-api-security/README.md) · [資料](../references/README.md#part-6) · [演習](../exercises/part-6.md) · [PR #41](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/41)
+[目次](../handbook/06-api-security/README.md) · [資料](../references/README.md#part-6) · [演習](../exercises/part-6.md) · [原稿 #41](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/41) · [技術解説 #73](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/73)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -115,7 +115,7 @@
 
 ## 07 データとデータベース
 
-[目次](../handbook/07-data-security/README.md) · [資料](../references/README.md#part-7) · [演習](../exercises/part-7.md) · [PR #43](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/43)
+[目次](../handbook/07-data-security/README.md) · [資料](../references/README.md#part-7) · [演習](../exercises/part-7.md) · [原稿 #43](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/43) · [技術解説 #75](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/75)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -127,7 +127,7 @@
 
 ## 08 クラウド基盤
 
-[目次](../handbook/08-cloud-security/README.md) · [資料](../references/README.md#part-8) · [演習](../exercises/part-8.md) · [PR #45](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/45)
+[目次](../handbook/08-cloud-security/README.md) · [資料](../references/README.md#part-8) · [演習](../exercises/part-8.md) · [原稿 #45](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/45) · [技術解説 #77](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/77)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -139,7 +139,7 @@
 
 ## 09 コンテナと仮想化
 
-[目次](../handbook/09-container-security/README.md) · [資料](../references/README.md#part-9) · [演習](../exercises/part-9.md) · [PR #47](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/47)
+[目次](../handbook/09-container-security/README.md) · [資料](../references/README.md#part-9) · [演習](../exercises/part-9.md) · [原稿 #47](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/47) · [技術解説 #79](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/79)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -151,7 +151,7 @@
 
 ## 10 ソフトウェアの供給網
 
-[目次](../handbook/10-supply-chain/README.md) · [資料](../references/README.md#part-10) · [演習](../exercises/part-10.md) · [PR #49](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/49)
+[目次](../handbook/10-supply-chain/README.md) · [資料](../references/README.md#part-10) · [演習](../exercises/part-10.md) · [原稿 #49](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/49) · [技術解説 #81](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/81)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -165,7 +165,7 @@
 
 ## 11 設計と脅威モデリング
 
-[目次](../handbook/11-security-architecture/README.md) · [資料](../references/README.md#part-11) · [演習](../exercises/part-11.md) · [PR #51](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/51)
+[目次](../handbook/11-security-architecture/README.md) · [資料](../references/README.md#part-11) · [演習](../exercises/part-11.md) · [原稿 #51](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/51) · [技術解説 #83](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/83)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -180,7 +180,7 @@
 
 ## 12 検知と復旧
 
-[目次](../handbook/12-incident-response/README.md) · [資料](../references/README.md#part-12) · [演習](../exercises/part-12.md) · [PR #53](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/53)
+[目次](../handbook/12-incident-response/README.md) · [資料](../references/README.md#part-12) · [演習](../exercises/part-12.md) · [原稿 #53](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/53) · [技術解説 #85](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/85)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -193,7 +193,7 @@
 
 ## 13 AIエージェント
 
-[目次](../handbook/13-ai-security/README.md) · [資料](../references/README.md#part-13) · [演習](../exercises/part-13.md) · [PR #55](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/55)
+[目次](../handbook/13-ai-security/README.md) · [資料](../references/README.md#part-13) · [演習](../exercises/part-13.md) · [原稿 #55](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/55) · [技術解説 #87](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/87)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -207,7 +207,7 @@
 
 ## 14 人と組織
 
-[目次](../handbook/14-organizational-security/README.md) · [資料](../references/README.md#part-14) · [演習](../exercises/part-14.md) · [PR #57](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/57)
+[目次](../handbook/14-organizational-security/README.md) · [資料](../references/README.md#part-14) · [演習](../exercises/part-14.md) · [原稿 #57](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/57) · [技術解説 #89](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/89)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
@@ -218,7 +218,7 @@
 
 ## 15 事例研究と総合演習
 
-[目次](../handbook/15-synthesis/README.md) · [資料](../references/README.md#part-15) · [演習](../exercises/part-15.md) · [PR #59](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/59)
+[目次](../handbook/15-synthesis/README.md) · [資料](../references/README.md#part-15) · [演習](../exercises/part-15.md) · [原稿 #59](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/59) · [技術解説 #91](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/91)
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
