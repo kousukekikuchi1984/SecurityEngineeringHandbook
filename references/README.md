@@ -222,3 +222,15 @@
 | [CLOUD-003](../handbook/08-cloud-security/CLOUD-003.md) | オブジェクトストレージ、CDN、WAF | [CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)、[RFC 9111](https://www.rfc-editor.org/rfc/rfc9111) |
 | [CLOUD-004](../handbook/08-cloud-security/CLOUD-004.md) | サーバーレス、インスタンスメタデータ、秘密管理 | [EC2 IMDSv2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html)、[OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) |
 | [CLOUD-005](../handbook/08-cloud-security/CLOUD-005.md) | Infrastructure as Code、設定のずれ、監査ログ | [CloudFormation Drift](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html)、[AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
+
+## [M8] 09 コンテナと仮想化
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [CTR-001](../handbook/09-container-security/CTR-001.md) | Docker、レジストリ、イメージと実行設定 | [Docker Build](https://docs.docker.com/build/building/best-practices/)、[Docker Engine Security](https://docs.docker.com/engine/security/) |
+| [CTR-002](../handbook/09-container-security/CTR-002.md) | Namespace、cgroupsと仮想マシンの違い | [Docker Engine Security](https://docs.docker.com/engine/security/) |
+| [CTR-003](../handbook/09-container-security/CTR-003.md) | Rootless、seccomp、AppArmorとSELinux | [Docker Rootless](https://docs.docker.com/engine/security/rootless/)、[Kubernetes Linux kernel security](https://kubernetes.io/docs/concepts/security/linux-kernel-security-constraints/) |
+| [CTR-004](../handbook/09-container-security/CTR-004.md) | 制御面、サービスアカウントとRBAC | [Kubernetes RBAC](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) |
+| [CTR-005](../handbook/09-container-security/CTR-005.md) | Pod SecurityとNetwork Policy | [Kubernetes Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)、[Kubernetes Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) |
