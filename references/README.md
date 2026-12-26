@@ -290,3 +290,14 @@
 | [AI-005](../handbook/13-ai-security/AI-005.md) | 承認対象と実行内容の一致、方針の強制 | [MCP 2025-06-18 Tools](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)、[OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) |
 | [AI-006](../handbook/13-ai-security/AI-006.md) | ワークフローの脅威モデルと監査可能性 | [OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
 | [AI-007](../handbook/13-ai-security/AI-007.md) | AI生成コードとモデルの供給網 | [OWASP LLM03 2025](https://genai.owasp.org/llmrisk/llm032025-supply-chain/)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) |
+
+## [M13] 14 人と組織
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [ORG-001](../handbook/14-organizational-security/ORG-001.md) | ソーシャルエンジニアリング、フィッシングと教育 | [FTC Recognize and Avoid Phishing](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams)、[NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) |
+| [ORG-002](../handbook/14-organizational-security/ORG-002.md) | 入退室、端末管理、異動と退職 | [NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) |
+| [ORG-003](../handbook/14-organizational-security/ORG-003.md) | ガバナンス、方針、リスク管理、コンプライアンス | [NIST CSF 2.0](https://www.nist.gov/cyberframework)、[NIST SP 800-30 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf) |
+| [ORG-004](../handbook/14-organizational-security/ORG-004.md) | 報告、調整、公表と責任分担 | [OWASP Vulnerability Disclosure](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) |
