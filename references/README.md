@@ -198,3 +198,15 @@
 | [API-010](../handbook/06-api-security/API-010.md) | REST、GraphQL、gRPC | [OWASP REST Security](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)、[OWASP GraphQL](https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html)、[gRPC Authentication](https://grpc.io/docs/guides/auth/) |
 | [API-011](../handbook/06-api-security/API-011.md) | WebSocketとWebhook | [OWASP WebSocket](https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html)、[GitHub Webhooks](https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks) |
 | [API-012](../handbook/06-api-security/API-012.md) | 例外、エラー応答と機密情報 | [OWASP Error Handling](https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
+
+## [M7] 07 データとデータベース
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [DATA-001](../handbook/07-data-security/DATA-001.md) | 個人情報、利用目的とデータの寿命 | [NIST Privacy Framework](https://www.nist.gov/privacy-framework)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
+| [DATA-002](../handbook/07-data-security/DATA-002.md) | PostgreSQLの権限と行レベルセキュリティ | [PostgreSQL 17 5.9](https://www.postgresql.org/docs/17/ddl-rowsecurity.html)、[OWASP Multi-Tenant Security](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html) |
+| [DATA-003](../handbook/07-data-security/DATA-003.md) | トランザクション、分離レベル、制約 | [PostgreSQL 17 13.2](https://www.postgresql.org/docs/17/transaction-iso.html) |
+| [DATA-004](../handbook/07-data-security/DATA-004.md) | 転送時と保存時の暗号化、マスキング | [OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
+| [DATA-005](../handbook/07-data-security/DATA-005.md) | バックアップ、復元と保持方針 | [PostgreSQL 17 Backup](https://www.postgresql.org/docs/17/backup.html)、[NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf) |
