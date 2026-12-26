@@ -179,3 +179,22 @@
 | [WEB-005](../handbook/05-web-security/WEB-005.md) | CSP、クリックジャッキング、HTTPセキュリティヘッダー | [OWASP CSP](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html) |
 | [WEB-006](../handbook/05-web-security/WEB-006.md) | オープンリダイレクトと戻り先 | [OWASP Redirects](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html) |
 | [WEB-007](../handbook/05-web-security/WEB-007.md) | アップロード、配信元、ダウンロード | [OWASP File Upload](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html)、[OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) |
+
+## [M7] 06 アプリケーションとAPI
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [API-001](../handbook/06-api-security/API-001.md) | 入力検証、型、未知の属性と一括代入 | [OWASP Input Validation](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)、[OWASP Mass Assignment](https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html) |
+| [API-002](../handbook/06-api-security/API-002.md) | SQLインジェクションとパラメーター化 | [OWASP SQL Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) |
+| [API-003](../handbook/06-api-security/API-003.md) | OSコマンドとテンプレートへの注入、出力処理 | [OWASP OS Command Injection Defense](https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html)、[OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) |
+| [API-004](../handbook/06-api-security/API-004.md) | パストラバーサルとファイル参照 | [OWASP Input Validation](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)、[OWASP File Upload](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html) |
+| [API-005](../handbook/06-api-security/API-005.md) | SSRF、外部実体参照（XXE）と通信制御 | [OWASP SSRF Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html)、[OWASP XXE Prevention](https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html) |
+| [API-006](../handbook/06-api-security/API-006.md) | 安全でないデシリアライズとRCEという結果 | [OWASP Deserialization](https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html) |
+| [API-007](../handbook/06-api-security/API-007.md) | IDOR、BOLA、BFLAとアクセス制御の不備 | [OWASP API Security 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) |
+| [API-008](../handbook/06-api-security/API-008.md) | レート制限と資源枯渇 | [OWASP API Security 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)、[OWASP GraphQL](https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html) |
+| [API-009](../handbook/06-api-security/API-009.md) | 業務ロジック、競合、TOCTOU、冪等性 | [MITRE CWE 367](https://cwe.mitre.org/data/definitions/367.html)、[PostgreSQL 17 13.2](https://www.postgresql.org/docs/17/transaction-iso.html)、[RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) |
+| [API-010](../handbook/06-api-security/API-010.md) | REST、GraphQL、gRPC | [OWASP REST Security](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)、[OWASP GraphQL](https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html)、[gRPC Authentication](https://grpc.io/docs/guides/auth/) |
+| [API-011](../handbook/06-api-security/API-011.md) | WebSocketとWebhook | [OWASP WebSocket](https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html)、[GitHub Webhooks](https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks) |
+| [API-012](../handbook/06-api-security/API-012.md) | 例外、エラー応答と機密情報 | [OWASP Error Handling](https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
