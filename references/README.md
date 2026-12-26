@@ -210,3 +210,15 @@
 | [DATA-003](../handbook/07-data-security/DATA-003.md) | トランザクション、分離レベル、制約 | [PostgreSQL 17 13.2](https://www.postgresql.org/docs/17/transaction-iso.html) |
 | [DATA-004](../handbook/07-data-security/DATA-004.md) | 転送時と保存時の暗号化、マスキング | [OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
 | [DATA-005](../handbook/07-data-security/DATA-005.md) | バックアップ、復元と保持方針 | [PostgreSQL 17 Backup](https://www.postgresql.org/docs/17/backup.html)、[NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf) |
+
+## [M8] 08 クラウド基盤
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [CLOUD-001](../handbook/08-cloud-security/CLOUD-001.md) | 責任共有モデル、IAMと開発・本番の分離 | [AWS Shared Responsibility](https://aws.amazon.com/compliance/shared-responsibility-model/)、[AWS IAM Best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
+| [CLOUD-002](../handbook/08-cloud-security/CLOUD-002.md) | VPC、Security Group、ネットワークACL | [Amazon VPC Security](https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html) |
+| [CLOUD-003](../handbook/08-cloud-security/CLOUD-003.md) | オブジェクトストレージ、CDN、WAF | [CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)、[RFC 9111](https://www.rfc-editor.org/rfc/rfc9111) |
+| [CLOUD-004](../handbook/08-cloud-security/CLOUD-004.md) | サーバーレス、インスタンスメタデータ、秘密管理 | [EC2 IMDSv2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html)、[OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) |
+| [CLOUD-005](../handbook/08-cloud-security/CLOUD-005.md) | Infrastructure as Code、設定のずれ、監査ログ | [CloudFormation Drift](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html)、[AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |

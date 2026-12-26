@@ -1,0 +1,27 @@
+# 実行時の秘密
+
+<!-- article: CLOUD-004 -->
+
+短時間だけ動く通知関数に、本番環境のすべての秘密を渡す必要はありません。
+
+インスタンスメタデータは実行環境に関する情報を提供します。AWSのEC2では設定に応じて役割の短期資格も扱います。サーバーレスの処理では各サービスの実行用の身元を確認します。
+
+通知専用の身元には送信に必要な秘密だけを取得させます。取得記録には対象と結果を残し、秘密の値を例外文や監視画面に含めません。
+
+## 確認問題
+
+資格の期限を短くしても取得権限が広い場合、何が残りますか。
+
+### 解答と根拠
+
+処理が動く間は新たな資格で不要な秘密も取得し得ます。対象を絞って拒否例を試します。
+
+## 参考資料
+
+[EC2 IMDSv2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html)、[OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
+
+業務例は[構成C](../../architectures/C.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+
+---
+
+[CLOUD-003](CLOUD-003.md) · [章の目次](README.md) · [次へ　構成の差分](CLOUD-005.md) · [全体目次](../../CURRICULUM.md)
