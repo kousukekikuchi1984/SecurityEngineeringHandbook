@@ -234,3 +234,17 @@
 | [CTR-003](../handbook/09-container-security/CTR-003.md) | Rootless、seccomp、AppArmorとSELinux | [Docker Rootless](https://docs.docker.com/engine/security/rootless/)、[Kubernetes Linux kernel security](https://kubernetes.io/docs/concepts/security/linux-kernel-security-constraints/) |
 | [CTR-004](../handbook/09-container-security/CTR-004.md) | 制御面、サービスアカウントとRBAC | [Kubernetes RBAC](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) |
 | [CTR-005](../handbook/09-container-security/CTR-005.md) | Pod SecurityとNetwork Policy | [Kubernetes Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)、[Kubernetes Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) |
+
+## [M9] 10 ソフトウェアの供給網
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [SC-001](../handbook/10-supply-chain/SC-001.md) | Git、GitHub、リポジトリ権限、ブランチ保護とコードレビュー | [GitHub Branch Protection](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) |
+| [SC-002](../handbook/10-supply-chain/SC-002.md) | 依存関係の混同、類似名とロックファイル | [npm CLI 11](https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json/)、[OWASP Software Supply Chain Security](https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html) |
+| [SC-003](../handbook/10-supply-chain/SC-003.md) | CI/CD、GitHub Actionsと外部アクション | [GitHub Actions Secure use](https://docs.github.com/en/actions/reference/security/secure-use) |
+| [SC-004](../handbook/10-supply-chain/SC-004.md) | CI/CDのOIDCと配備条件 | [GitHub Actions OpenID Connect](https://docs.github.com/en/actions/concepts/security/openid-connect) |
+| [SC-005](../handbook/10-supply-chain/SC-005.md) | SBOM、SCAと脆弱性管理 | [OWASP Software Supply Chain Security](https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html)、[OWASP Vulnerable Dependency Management](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html) |
+| [SC-006](../handbook/10-supply-chain/SC-006.md) | 秘密の検出、SAST、DASTの対象と限界 | [OWASP Source Code Analysis](https://owasp.org/www-community/Source_Code_Analysis_Tools)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[OWASP Software Supply Chain Security](https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html) |
+| [SC-007](../handbook/10-supply-chain/SC-007.md) | 署名、来歴、再現可能ビルド、SLSA | [SLSA v1.1 Verifying artifacts](https://slsa.dev/spec/v1.1/verifying-artifacts)、[Reproducible Builds Definition](https://reproducible-builds.org/docs/definition/) |
