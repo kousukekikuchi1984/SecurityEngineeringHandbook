@@ -118,3 +118,19 @@
 | [OS-005](../handbook/01-operating-systems/OS-005.md) | 所有権、借用、unsafeの境界 | [Rust Book 4.1](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)、[Rust Book 20.1](https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html) |
 | [OS-006](../handbook/01-operating-systems/OS-006.md) | 並行更新と同期 | [Rust Book 16.3](https://doc.rust-lang.org/book/ch16-03-shared-state.html) |
 | [OS-007](../handbook/01-operating-systems/OS-007.md) | プロセス分離、サンドボックス、仮想化 | [Docker Engine Security](https://docs.docker.com/engine/security/)、[OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) |
+
+## [M3] 02 通信経路とネットワーク
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [NET-001](../handbook/02-networking/NET-001.md) | OSI参照モデル、TCP/IP、Ethernet、ARP | [RFC 1122](https://www.rfc-editor.org/rfc/rfc1122)、[RFC 826](https://www.rfc-editor.org/rfc/rfc826) |
+| [NET-002](../handbook/02-networking/NET-002.md) | IP、DHCP、ルーティング、NAT、ICMP | [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131)、[RFC 3022](https://www.rfc-editor.org/rfc/rfc3022)、[RFC 1122](https://www.rfc-editor.org/rfc/rfc1122) |
+| [NET-003](../handbook/02-networking/NET-003.md) | TCPとUDP、再送と順序 | [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293)、[RFC 768](https://www.rfc-editor.org/rfc/rfc768) |
+| [NET-004](../handbook/02-networking/NET-004.md) | DNSの問い合わせとキャッシュ | [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034) |
+| [NET-005](../handbook/02-networking/NET-005.md) | 要求、応答、ヘッダー、キャッシュ | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) |
+| [NET-006](../handbook/02-networking/NET-006.md) | プロキシ、リバースプロキシ、負荷分散とHTTPS | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
+| [NET-007](../handbook/02-networking/NET-007.md) | HTTP/2、HTTP/3、QUIC | [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113)、[RFC 9114](https://www.rfc-editor.org/rfc/rfc9114) |
+| [NET-008](../handbook/02-networking/NET-008.md) | 盗聴、改ざん、なりすましとFirewall、VPN、分割 | [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
+| [NET-009](../handbook/02-networking/NET-009.md) | DoS、DDoSと資源の上限 | [RFC 4732](https://www.rfc-editor.org/rfc/rfc4732) |
