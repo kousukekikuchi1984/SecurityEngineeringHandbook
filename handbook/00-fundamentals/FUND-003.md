@@ -75,4 +75,4 @@ flowchart TD
 
 [前の記事：主体とデータフロー](FUND-002.md) · [第00章の目次](README.md) · [用語集](../../glossary/README.md) · [全体目次](../../CURRICULUM.md)
 
-次の記事は FUND-004「脅威からリスクまで」（未執筆）です。
+[次の記事：脅威からリスクまで](FUND-004.md)
