@@ -301,3 +301,13 @@
 | [ORG-002](../handbook/14-organizational-security/ORG-002.md) | 入退室、端末管理、異動と退職 | [NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) |
 | [ORG-003](../handbook/14-organizational-security/ORG-003.md) | ガバナンス、方針、リスク管理、コンプライアンス | [NIST CSF 2.0](https://www.nist.gov/cyberframework)、[NIST SP 800-30 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf) |
 | [ORG-004](../handbook/14-organizational-security/ORG-004.md) | 報告、調整、公表と責任分担 | [OWASP Vulnerability Disclosure](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) |
+
+## [M14] 15 事例研究と総合演習
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [LAB-001](../handbook/15-synthesis/LAB-001.md) | 公式報告の事実と架空構成への類推 | [GitHub October 21 post-incident analysis](https://github.blog/news-insights/company-news/oct21-post-incident-analysis/) |
+| [LAB-002](../handbook/15-synthesis/LAB-002.md) | 新しい連携先を追加する変更案 | [OWASP Multi-Tenant Security](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) |
+| [LAB-003](../handbook/15-synthesis/LAB-003.md) | 合成ログと企業別の影響 | [NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)、[NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf) |
