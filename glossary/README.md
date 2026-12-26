@@ -21,6 +21,9 @@
 | 影響範囲 | Blast radius | 一つの侵害が影響し得る範囲 | [FUND-005](../handbook/00-fundamentals/FUND-005.md) |
 | 脅威モデル | Threat model | 資産や脅威と防御の前提をまとめたもの | [FUND-006](../handbook/00-fundamentals/FUND-006.md) |
 | 不変条件 | Invariant | 対象となるすべての状態で成立する条件 | [FUND-006](../handbook/00-fundamentals/FUND-006.md) |
+| 最小権限 | Least privilege | 必要な操作を対象と期間を絞って許す原則 | [FUND-007](../handbook/00-fundamentals/FUND-007.md) |
+| 職務分離 | Separation of duties | 一人で重要な手続きを完結できないよう仕事を分けること | [FUND-007](../handbook/00-fundamentals/FUND-007.md) |
+| ゼロトラスト | Zero trust | ネットワークの場所などだけで信頼を与えない考え方 | [FUND-007](../handbook/00-fundamentals/FUND-007.md) |
 | 基本ソフト | Operating System (OS) | 実行と資源を管理するソフトウェア | [OS-001](../handbook/01-operating-systems/README.md) |
 | 名前解決 | Domain Name System (DNS) | 名前に対応する情報を引く仕組み | [NET-004](../handbook/02-networking/README.md) |
 | 通信路の保護 | Transport Layer Security (TLS) | 通信相手や通信内容を保護する仕組み | [CRYPTO-006](../handbook/03-cryptography/README.md) |
