@@ -56,3 +56,9 @@
 2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
 
 参考資料　[OWASP Threat Modeling Process のモデル化と脅威分析](https://owasp.org/www-community/Threat_Modeling_Process)、[Leslie Lamport, PlusCal Tutorial, Session 6 の invariant に関する説明](https://lamport.azurewebsites.net/tla/tutorial/session6.html)、[OWASP Authorization Cheat Sheet の要求ごとの権限確認](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
+
+## FUND-007 必要な権限の絞り方
+
+2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
+
+参考資料　[OWASP Authorization Cheat Sheet の Least Privileges と Deny by Default](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[NIST SP 800-207, Zero Trust Architecture の概要](https://csrc.nist.gov/pubs/sp/800/207/final)。
