@@ -11,7 +11,6 @@
 | データフロー | Data flow | データが送り手から受け取り手へ移る経路 | [FUND-002](../handbook/00-fundamentals/FUND-002.md) |
 | 信頼境界 | Trust Boundary | データや相手を信用する前提が変わる場所 | [FUND-003](../handbook/00-fundamentals/FUND-003.md) |
 | 強制点 | Policy Enforcement Point | 許可や拒否の判断を実際の処理に反映する箇所 | [FUND-003](../handbook/00-fundamentals/FUND-003.md) |
-| 不変条件 | Security Invariant | どの許された状態でも守る条件 | [FUND-006](../handbook/00-fundamentals/README.md) |
 | 脅威 | Threat | 損害につながり得る事象や状況 | [FUND-004](../handbook/00-fundamentals/FUND-004.md) |
 | 脅威主体 | Threat actor | 意図して害を及ぼそうとする人や集団 | [FUND-004](../handbook/00-fundamentals/FUND-004.md) |
 | 脆弱性 | Vulnerability | 損害を招き得る弱点 | [FUND-004](../handbook/00-fundamentals/FUND-004.md) |
@@ -20,6 +19,8 @@
 | 攻撃面 | Attack surface | 入出力の経路とそれを保護する処理の全体 | [FUND-005](../handbook/00-fundamentals/FUND-005.md) |
 | 攻撃ベクトル | Attack vector | 攻撃が資産に及ぶ経路や手段 | [FUND-005](../handbook/00-fundamentals/FUND-005.md) |
 | 影響範囲 | Blast radius | 一つの侵害が影響し得る範囲 | [FUND-005](../handbook/00-fundamentals/FUND-005.md) |
+| 脅威モデル | Threat model | 資産や脅威と防御の前提をまとめたもの | [FUND-006](../handbook/00-fundamentals/FUND-006.md) |
+| 不変条件 | Invariant | 対象となるすべての状態で成立する条件 | [FUND-006](../handbook/00-fundamentals/FUND-006.md) |
 | 基本ソフト | Operating System (OS) | 実行と資源を管理するソフトウェア | [OS-001](../handbook/01-operating-systems/README.md) |
 | 名前解決 | Domain Name System (DNS) | 名前に対応する情報を引く仕組み | [NET-004](../handbook/02-networking/README.md) |
 | 通信路の保護 | Transport Layer Security (TLS) | 通信相手や通信内容を保護する仕組み | [CRYPTO-006](../handbook/03-cryptography/README.md) |

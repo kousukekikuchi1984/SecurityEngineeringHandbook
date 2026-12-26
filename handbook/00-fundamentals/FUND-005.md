@@ -63,4 +63,4 @@ flowchart TD
 
 [前の記事](FUND-004.md) · [第00章の目次](README.md) · [用語集](../../glossary/README.md) · [全体目次](../../CURRICULUM.md)
 
-次の記事は FUND-006「守り続ける条件」（未執筆）です。
+[次の記事：守り続ける条件](FUND-006.md)
