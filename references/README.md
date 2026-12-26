@@ -62,3 +62,9 @@
 2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
 
 参考資料　[OWASP Authorization Cheat Sheet の Least Privileges と Deny by Default](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[NIST SP 800-207, Zero Trust Architecture の概要](https://csrc.nist.gov/pubs/sp/800/207/final)。
+
+## FUND-008 障害に強い設計
+
+2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
+
+参考資料　[OWASP Authorization Cheat Sheet の Deny by Default](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[OWASP Fail Securely の検査失敗時の扱い](https://owasp.org/www-community/Fail_securely)、[NIST Glossary, Defense in Depth の多層的な対策の定義](https://csrc.nist.gov/glossary/term/defense_in_depth)。

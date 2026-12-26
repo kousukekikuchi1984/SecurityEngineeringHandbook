@@ -13,6 +13,6 @@
 | FUND-005 | [攻撃面と侵害範囲](FUND-005.md) | 入口、経路、得られる能力と制約 | FUND-004 | 到達可能な資産と範囲外の資産を分ける | M1 | Technical Review |
 | FUND-006 | [守り続ける条件](FUND-006.md) | 脅威モデルとセキュリティ不変条件 | FUND-005 | 業務要件を検査可能な条件に直す | M1 | Technical Review |
 | FUND-007 | [必要な権限の絞り方](FUND-007.md) | 最小権限とゼロトラストの考え方 | FUND-006 | 主体ごとに不要な操作を除く | M1 | Technical Review |
-| FUND-008 | 障害に強い設計 | 多層防御、安全な初期値と失敗時の動作 | FUND-007 | 設計段階で利便性と拒否時の損失を比較する | M1 | Planned |
+| FUND-008 | [障害に強い設計](FUND-008.md) | 多層防御、安全な初期値と失敗時の動作 | FUND-007 | 設計段階で利便性と拒否時の損失を比較する | M1 | Technical Review |
 
 [全体目次](../../CURRICULUM.md) · 章を移動　[01 コンピュータとOS](../../handbook/01-operating-systems/README.md)
