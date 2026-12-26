@@ -1,5 +1,7 @@
 # 13 AIエージェント
 
+攻撃側がAIを使う場合は、[ARTEXの事例と防御の判断](../../handbook/12-incident-response/IR-002.md#artexを使う攻撃に監視を増やすだけで間に合うか)を参照してください。
+
 目標は「提案から実行までの権限を制限する」です。[構成E](../../architectures/E.md)を手元に置いてください。
 
 先に読む章　[12 検知と復旧](../../handbook/12-incident-response/README.md)
