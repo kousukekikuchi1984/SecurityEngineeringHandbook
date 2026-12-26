@@ -86,3 +86,9 @@
 2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
 
 参考資料　[Kubernetes公式ドキュメント RBAC Good Practices の Workload creation](https://kubernetes.io/docs/concepts/security/rbac-good-practices/)、[NIST SP 800-207 の場所に基づく暗黙の信頼についての説明](https://csrc.nist.gov/pubs/sp/800/207/final)。
+
+## 図版D 構成Dの読解ガイド
+
+2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
+
+参考資料　[SLSA v1.1 Verifying Artifacts の来歴の検証と subject の照合](https://slsa.dev/spec/v1.1/verifying-artifacts)。
