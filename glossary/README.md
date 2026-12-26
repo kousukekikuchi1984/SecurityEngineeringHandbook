@@ -67,6 +67,7 @@
 | 来歴 | Provenance | 成果物の生成過程を追う記録 | [SC-007](../handbook/10-supply-chain/SC-007.md) |
 | 信頼基盤 | Trusted Computing Base (TCB) | 保護の保証を支える仕組みの集合 | [ARCH-001](../handbook/11-security-architecture/ARCH-001.md) |
 | 監査証跡 | Audit trail | 操作と結果をたどるための記録 | [IR-001](../handbook/12-incident-response/IR-001.md) |
+| AIエージェント | AI agent | 目標に沿って次の操作を選び、ツールの実行結果に応じて判断を更新する仕組み | [IR-002](../handbook/12-incident-response/IR-002.md) |
 | 目標復旧時間 | Recovery Time Objective (RTO) | 業務を再開するまでの時間の目標 | [IR-005](../handbook/12-incident-response/IR-005.md) |
 | 目標復旧時点 | Recovery Point Objective (RPO) | どの時点までの記録を復元するかの目標 | [IR-005](../handbook/12-incident-response/IR-005.md) |
 | 検索拡張生成 | Retrieval-Augmented Generation (RAG) | 検索で得た資料を回答の生成に使う方式 | [AI-002](../handbook/13-ai-security/AI-002.md) |
