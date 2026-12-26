@@ -263,3 +263,16 @@
 | [ARCH-006](../handbook/11-security-architecture/ARCH-006.md) | 遅延、部分故障と失効 | [OWASP Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)、[NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) |
 | [ARCH-007](../handbook/11-security-architecture/ARCH-007.md) | 状態遷移、不変条件と反例 | [PlusCal Tutorial 6](https://lamport.azurewebsites.net/tla/tutorial/session6.html) |
 | [ARCH-008](../handbook/11-security-architecture/ARCH-008.md) | 証拠、残存リスクと担当者 | [NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[OWASP Threat Modeling](https://owasp.org/www-community/Threat_Modeling) |
+
+## [M11] 12 検知と復旧
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [IR-001](../handbook/12-incident-response/IR-001.md) | ログ、時刻、相関IDと保全 | [OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)、[AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
+| [IR-002](../handbook/12-incident-response/IR-002.md) | SIEM、IDS、IPS、EDRの観測点 | [NIST SP 800-94](https://csrc.nist.gov/pubs/sp/800/94/final)、[Microsoft Defender EDR](https://learn.microsoft.com/en-us/defender-endpoint/overview-endpoint-detection-response)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
+| [IR-003](../handbook/12-incident-response/IR-003.md) | 分類、証拠保全とデジタルフォレンジックの基礎 | [NIST SP 800-86](https://csrc.nist.gov/pubs/sp/800/86/final)、[NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) |
+| [IR-004](../handbook/12-incident-response/IR-004.md) | 影響調査、隔離、原因の除去 | [NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)、[OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) |
+| [IR-005](../handbook/12-incident-response/IR-005.md) | 災害復旧、RTO、RPOと事業継続 | [NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)、[PostgreSQL 17 Backup](https://www.postgresql.org/docs/17/backup.html) |
+| [IR-006](../handbook/12-incident-response/IR-006.md) | ポストモーテムと再発防止 | [NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
