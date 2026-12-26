@@ -104,3 +104,17 @@
 2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
 
 参考資料　[OWASP Multi-Tenant Security Cheat Sheet の企業の識別と分離](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization Cheat Sheet の要求ごとの権限確認と試験](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
+
+## [M2] 01 コンピュータとOS
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [OS-001](../handbook/01-operating-systems/OS-001.md) | CPU、アドレス、スタックとヒープ | [OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf)、[Rust Book 4.1](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) |
+| [OS-002](../handbook/01-operating-systems/OS-002.md) | プロセス、スレッド、仮想メモリ | [Linux pthreads(7)](https://man7.org/linux/man-pages/man7/pthreads.7.html)、[OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) |
+| [OS-003](../handbook/01-operating-systems/OS-003.md) | ユーザー空間とシステムコール | [Linux syscalls(2)](https://man7.org/linux/man-pages/man2/syscalls.2.html)、[Linux path_resolution(7)](https://man7.org/linux/man-pages/man7/path_resolution.7.html) |
+| [OS-004](../handbook/01-operating-systems/OS-004.md) | 所有者、グループ、パーミッションとLinux Capabilities | [Linux path_resolution(7)](https://man7.org/linux/man-pages/man7/path_resolution.7.html) |
+| [OS-005](../handbook/01-operating-systems/OS-005.md) | 所有権、借用、unsafeの境界 | [Rust Book 4.1](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)、[Rust Book 20.1](https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html) |
+| [OS-006](../handbook/01-operating-systems/OS-006.md) | 並行更新と同期 | [Rust Book 16.3](https://doc.rust-lang.org/book/ch16-03-shared-state.html) |
+| [OS-007](../handbook/01-operating-systems/OS-007.md) | プロセス分離、サンドボックス、仮想化 | [Docker Engine Security](https://docs.docker.com/engine/security/)、[OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) |
