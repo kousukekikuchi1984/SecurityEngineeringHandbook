@@ -44,3 +44,9 @@
 2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
 
 参考資料　[NIST SP 800-30 Rev. 1「Guide for Conducting Risk Assessments」第2章・第3章の脅威、脆弱性、可能性、影響](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf)、[OWASP Threat Modeling Process の脅威分析](https://owasp.org/www-community/Threat_Modeling_Process)。
+
+## FUND-005 攻撃面と侵害範囲
+
+2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
+
+参考資料　[OWASP Attack Surface Analysis Cheat Sheet の Defining the Attack Surface](https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html)。
