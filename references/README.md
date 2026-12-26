@@ -149,3 +149,19 @@
 | [CRYPTO-006](../handbook/03-cryptography/CRYPTO-006.md) | 鍵交換、相手の認証、通信の保護 | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
 | [CRYPTO-007](../handbook/03-cryptography/CRYPTO-007.md) | ソルト、鍵導出関数（KDF）、照合コスト | [OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) |
 | [CRYPTO-008](../handbook/03-cryptography/CRYPTO-008.md) | KMS、HSM、ローテーションと廃棄 | [OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)、[OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) |
+
+## [M5] 04 主体とアクセス管理
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [IAM-001](../handbook/04-identity/IAM-001.md) | Identity、認証、認可、利用記録 | [OWASP Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
+| [IAM-002](../handbook/04-identity/IAM-002.md) | パスワード、多要素認証、WebAuthnとパスキー | [OWASP MFA](https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html)、[W3C WebAuthn Level 2](https://www.w3.org/TR/webauthn-2/) |
+| [IAM-003](../handbook/04-identity/IAM-003.md) | Cookie、セッション、トークンとJWT | [OWASP Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)、[RFC 8725](https://www.rfc-editor.org/rfc/rfc8725) |
+| [IAM-004](../handbook/04-identity/IAM-004.md) | ACL、RBAC、ABAC、ReBAC | [OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) |
+| [IAM-005](../handbook/04-identity/IAM-005.md) | Capability、失効、混乱した代理人と権限昇格 | [AWS IAM Confused deputy](https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) |
+| [IAM-006](../handbook/04-identity/IAM-006.md) | クライアント、対象資源とスコープ | [RFC 9700](https://www.rfc-editor.org/rfc/rfc9700) |
+| [IAM-007](../handbook/04-identity/IAM-007.md) | OpenID Connect、SAMLとSSO | [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html)、[OWASP SAML Security](https://cheatsheetseries.owasp.org/cheatsheets/SAML_Security_Cheat_Sheet.html) |
+| [IAM-008](../handbook/04-identity/IAM-008.md) | APIキー、サービスアカウント、ワークロードID | [OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)、[AWS IAM Best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
+| [IAM-009](../handbook/04-identity/IAM-009.md) | テナント所属と資源所有者 | [OWASP Multi-Tenant Security](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) |
