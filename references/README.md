@@ -248,3 +248,18 @@
 | [SC-005](../handbook/10-supply-chain/SC-005.md) | SBOM、SCAと脆弱性管理 | [OWASP Software Supply Chain Security](https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html)、[OWASP Vulnerable Dependency Management](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html) |
 | [SC-006](../handbook/10-supply-chain/SC-006.md) | 秘密の検出、SAST、DASTの対象と限界 | [OWASP Source Code Analysis](https://owasp.org/www-community/Source_Code_Analysis_Tools)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[OWASP Software Supply Chain Security](https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html) |
 | [SC-007](../handbook/10-supply-chain/SC-007.md) | 署名、来歴、再現可能ビルド、SLSA | [SLSA v1.1 Verifying artifacts](https://slsa.dev/spec/v1.1/verifying-artifacts)、[Reproducible Builds Definition](https://reproducible-builds.org/docs/definition/) |
+
+## [M10] 11 設計と脅威モデリング
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [ARCH-001](../handbook/11-security-architecture/ARCH-001.md) | データフロー図、境界、信頼基盤（TCB） | [OWASP Threat Modeling](https://owasp.org/www-community/Threat_Modeling)、[NIST Glossary TCB](https://csrc.nist.gov/glossary/term/trusted_computing_base) |
+| [ARCH-002](../handbook/11-security-architecture/ARCH-002.md) | STRIDE、悪用事例と攻撃木の読み方 | [Microsoft STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats)、[Schneier Attack Trees 1999](https://www.schneier.com/academic/archives/1999/12/attack_trees.html) |
+| [ARCH-003](../handbook/11-security-architecture/ARCH-003.md) | リスク評価、要件、不変条件 | [NIST SP 800-30 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf)、[NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) |
+| [ARCH-004](../handbook/11-security-architecture/ARCH-004.md) | 完全仲介、参照モニター、最小権限、職務分離 | [NIST Glossary Reference Monitor](https://csrc.nist.gov/glossary/term/reference_monitor)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) |
+| [ARCH-005](../handbook/11-security-architecture/ARCH-005.md) | ゼロトラストアーキテクチャと設計パターン | [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final)、[NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) |
+| [ARCH-006](../handbook/11-security-architecture/ARCH-006.md) | 遅延、部分故障と失効 | [OWASP Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)、[NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) |
+| [ARCH-007](../handbook/11-security-architecture/ARCH-007.md) | 状態遷移、不変条件と反例 | [PlusCal Tutorial 6](https://lamport.azurewebsites.net/tla/tutorial/session6.html) |
+| [ARCH-008](../handbook/11-security-architecture/ARCH-008.md) | 証拠、残存リスクと担当者 | [NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[OWASP Threat Modeling](https://owasp.org/www-community/Threat_Modeling) |
