@@ -1,0 +1,27 @@
+# 構成の差分
+
+<!-- article: CLOUD-005 -->
+
+本番の通信設定が設計図より広くなっています。いつ誰が変えたのでしょうか。
+
+構成をコードで管理する方式（Infrastructure as Code）では、宣言した状態と実際の差を構成のずれ（drift）として調べます。検出対象外の資源や属性もあるため、差分なしという結果には範囲を添えます。
+
+監査記録から変更主体、時刻、操作対象を確認します。緊急対応の一時変更なら復元予定を調べ、必要性を確認せずに上書きしないようにします。
+
+## 確認問題
+
+変更履歴だけで現在の到達性が分かりますか。
+
+### 解答と根拠
+
+その後の変更や経路も関係します。現在の設定と想定した通信試験の結果を突き合わせます。
+
+## 参考資料
+
+[CloudFormation Drift](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html)、[AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
+
+業務例は[構成C](../../architectures/C.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+
+---
+
+[CLOUD-004](CLOUD-004.md) · [章の目次](README.md) · [章末演習](../../exercises/part-8.md) · [全体目次](../../CURRICULUM.md)
