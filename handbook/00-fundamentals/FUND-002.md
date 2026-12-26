@@ -75,4 +75,4 @@ flowchart TD
 
 [前の記事：資産と保護の目的](FUND-001.md) · [第00章の目次](README.md) · [用語集](../../glossary/README.md) · [全体目次](../../CURRICULUM.md)
 
-次の記事は FUND-003「信頼境界と強制点」（未執筆）です。
+[次の記事：信頼境界と強制点](FUND-003.md)

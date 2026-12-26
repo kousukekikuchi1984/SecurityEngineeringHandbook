@@ -22,9 +22,19 @@
 
 ## FUND-002 主体とデータフロー
 
-2026-12-26に執筆担当のCodexが以下を照合しました。独立レビューは未了です。アカウントの共有範囲、企業別の採番、応答の項目、受付番号の例は本書の仮定です。
+2026-12-26に執筆担当のCodexが以下を照合しました。[PR #17](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/17) は利用者のレビューで承認済みです。アカウントの共有範囲、企業別の採番、応答の項目、受付番号の例は本書の仮定です。
 
 | 主張 | 発行元・資料・該当箇所 | 版 | 状態 |
 | --- | --- | --- | --- |
 | 身元とその権限で動く処理の区別 | [RFC Editor, Internet Security Glossary](https://www.rfc-editor.org/rfc/rfc4949.html) の principal と subject（1a） | RFC 4949、第2版、2007年8月。用語の参考資料 | 照合済み |
 | 処理や保存先を通るデータの経路 | [OWASP, Threat Modeling Process](https://owasp.org/www-community/Threat_Modeling_Process) の Data Flow Diagrams | オンライン版 | 照合済み |
+
+## FUND-003 信頼境界と強制点
+
+2026-12-26に執筆担当のCodexが以下を照合しました。独立レビューは未了です。
+
+| 主張 | 発行元・資料・該当箇所 | 版 | 状態 |
+| --- | --- | --- | --- |
+| 信頼の前提が変わる箇所を図に示す | [OWASP, Threat Modeling Process](https://owasp.org/www-community/Threat_Modeling_Process) の Data Flow Diagrams、Privilege Boundary | オンライン版 | 照合済み |
+| 資源へのアクセスを実際に制限する強制点 | [NIST Glossary, Policy Enforcement Point](https://csrc.nist.gov/glossary/term/policy_enforcement_point) の SP 800-95 に由来する定義 | オンライン版 | 照合済み |
+| 要求ごとの権限確認、画面側の検査の限界 | [OWASP, Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) の Validate the Permissions on Every Request とクライアント側の検査に関する節 | オンライン版 | 照合済み |

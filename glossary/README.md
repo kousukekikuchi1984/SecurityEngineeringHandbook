@@ -9,7 +9,8 @@
 | 主体 | Principal | 操作を許すか判断する基準となる身元 | [FUND-002](../handbook/00-fundamentals/FUND-002.md) |
 | 実行主体 | Subject | 主体に与えられた権限で動く処理 | [FUND-002](../handbook/00-fundamentals/FUND-002.md) |
 | データフロー | Data flow | データが送り手から受け取り手へ移る経路 | [FUND-002](../handbook/00-fundamentals/FUND-002.md) |
-| 信頼境界 | Trust Boundary | データや相手を信用する前提が変わる場所 | [FUND-003](../handbook/00-fundamentals/README.md) |
+| 信頼境界 | Trust Boundary | データや相手を信用する前提が変わる場所 | [FUND-003](../handbook/00-fundamentals/FUND-003.md) |
+| 強制点 | Policy Enforcement Point | 許可や拒否の判断を実際の処理に反映する箇所 | [FUND-003](../handbook/00-fundamentals/FUND-003.md) |
 | 脅威 | Threat | 損害をもたらし得る事象や状況 | [FUND-004](../handbook/00-fundamentals/README.md) |
 | 脆弱性 | Vulnerability | 被害につながり得る弱点 | [FUND-004](../handbook/00-fundamentals/README.md) |
 | リスク | Risk | 起こりやすさと影響から見た懸念の大きさ | [FUND-004](../handbook/00-fundamentals/README.md) |
