@@ -134,3 +134,18 @@
 | [NET-007](../handbook/02-networking/NET-007.md) | HTTP/2、HTTP/3、QUIC | [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113)、[RFC 9114](https://www.rfc-editor.org/rfc/rfc9114) |
 | [NET-008](../handbook/02-networking/NET-008.md) | 盗聴、改ざん、なりすましとFirewall、VPN、分割 | [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
 | [NET-009](../handbook/02-networking/NET-009.md) | DoS、DDoSと資源の上限 | [RFC 4732](https://www.rfc-editor.org/rfc/rfc4732) |
+
+## [M4] 03 暗号技術の使い方
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [CRYPTO-001](../handbook/03-cryptography/CRYPTO-001.md) | 符号化、暗号化、ハッシュ関数 | [OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) |
+| [CRYPTO-002](../handbook/03-cryptography/CRYPTO-002.md) | エントロピーと一意性 | [OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)、[RFC 5116](https://www.rfc-editor.org/rfc/rfc5116) |
+| [CRYPTO-003](../handbook/03-cryptography/CRYPTO-003.md) | MACと認証付き暗号 | [RFC 5116](https://www.rfc-editor.org/rfc/rfc5116)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html) |
+| [CRYPTO-004](../handbook/03-cryptography/CRYPTO-004.md) | 公開鍵暗号、デジタル署名と鍵交換 | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html) |
+| [CRYPTO-005](../handbook/03-cryptography/CRYPTO-005.md) | PKI、証明書の連鎖と名前 | [RFC 9525](https://www.rfc-editor.org/rfc/rfc9525)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
+| [CRYPTO-006](../handbook/03-cryptography/CRYPTO-006.md) | 鍵交換、相手の認証、通信の保護 | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
+| [CRYPTO-007](../handbook/03-cryptography/CRYPTO-007.md) | ソルト、鍵導出関数（KDF）、照合コスト | [OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) |
+| [CRYPTO-008](../handbook/03-cryptography/CRYPTO-008.md) | KMS、HSM、ローテーションと廃棄 | [OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)、[OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) |
