@@ -2,7 +2,7 @@
 
 請求書の番号を受け取ったとき、その人に請求書を見せてよいと誰が判断するのでしょうか。架空のサービスを題材に、設計図から守る対象を見つけ、実装やテスト、復旧の判断までたどる日本語の教科書です。
 
-Webアプリの開発経験があれば始められます。セキュリティの予備知識は要りません。現在は第00章を執筆中です。
+Webアプリの開発経験があれば始められます。セキュリティの予備知識は要りません。全16章・110記事の初版候補です。本文と演習を通読できます。独立レビューを待っている段階で、初版の公開は未決定です。
 
 ## 最初の読み方
 
@@ -13,10 +13,18 @@ Webアプリの開発経験があれば始められます。セキュリティ�
 ## 調べたいことから探す
 
 - 技術やプロトコルは[章別のテーマ](CURRICULUM.md)、システムの構成は[5つの設計図](architectures/README.md)から探せます。
-- [攻撃の対象](attack-catalog/README.md#対象別)・[被害の種類](attack-catalog/README.md#影響別)・[原因](attack-catalog/README.md#原因別)から関連する記事の計画を引けます。
+- [攻撃の対象](attack-catalog/README.md#対象別)・[被害の種類](attack-catalog/README.md#影響別)・[原因](attack-catalog/README.md#原因別)から関連記事を引けます。
 - [防御策](docs/controls.md)・[公表された事故の事例研究](case-studies/README.md)・[演習](exercises/README.md)にも入口を設けています。
 
+## 目的に合わせて読む
+
+- 企業をまたぐ閲覧を防ぎたいときは、[主体](handbook/00-fundamentals/FUND-002.md)から[認可漏れ](handbook/06-api-security/API-007.md)、[保存先での制限](handbook/07-data-security/DATA-002.md)へ進みます。
+- 本番に届く変更を確認するなら、[構成D](architectures/D.md)を開き、[配備の身元](handbook/10-supply-chain/SC-004.md)と[成果物の照合](handbook/10-supply-chain/SC-007.md)を比べます。
+- 全体を復習するときは、[公式報告の読解](handbook/15-synthesis/LAB-001.md)から[総合演習](exercises/part-15.md)へ進みます。
+
 ## 執筆に参加する
+
+[初版の変更記録とレビュー手順](docs/first-edition.md) · [記事別の確認表](docs/review-index.md)
 
 [ロードマップ](ROADMAP.md) · [執筆手順と検査](CONTRIBUTING.md) · [資料台帳](references/README.md) · [安全上の報告](SECURITY.md)
 

@@ -16,11 +16,13 @@ PostgreSQLのRead Committedでは同じ取引内でも文ごとに見える状�
 
 今回の処理で承認が成立した証拠がありません。既存結果を確認し、余分な予約を作らないようにします。
 
-## 参考資料
+## 関連資料
 
-[PostgreSQL 17 13.2](https://www.postgresql.org/docs/17/transaction-iso.html)
+前提記事　[DATA-002 行へのアクセス](../../handbook/07-data-security/DATA-002.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[PostgreSQL 17 13.2](https://www.postgresql.org/docs/17/transaction-iso.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-7)に確認日を記載しています。
 
 ---
 

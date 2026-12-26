@@ -8,6 +8,20 @@
 
 [Rustの検査例](../../samples/ARCH-007/model.rs)は各状態から取り得る操作を列挙します。取り消しを無視する誤った規則も比較し、承認、取り消し、送信という反例を確認します。
 
+## どの状態で送信が許されるか
+
+矢印は受理する操作による状態の変化です。拒否した操作は状態を変えないため省きます。
+
+```mermaid
+stateDiagram-v2
+    [*] --> 申請中
+    申請中 --> 承認済み : 承認
+    承認済み --> 取消済み : 取り消し
+    承認済み --> 承認済み : 送信
+```
+
+このモデルは承認済みのまま送信できるため、二重送信の防止までは保証しません。そこまで調べるには送信済みの状態と再送時の規則を加えます。
+
 ## 確認問題
 
 三状態の検査が成功すれば本番の遅延にも対応できますか。
@@ -16,11 +30,13 @@
 
 このモデルには送信中や記録の複製がありません。実装にそうした状態があれば追加し、検査対象の範囲を広げます。
 
-## 参考資料
+## 関連資料
 
-[PlusCal Tutorial 6](https://lamport.azurewebsites.net/tla/tutorial/session6.html)
+前提記事　[ARCH-006 分散処理の保証](../../handbook/11-security-architecture/ARCH-006.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[PlusCal Tutorial 6](https://lamport.azurewebsites.net/tla/tutorial/session6.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-11)に確認日を記載しています。
 
 ---
 

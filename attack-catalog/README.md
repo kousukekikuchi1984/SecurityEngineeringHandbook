@@ -1,6 +1,6 @@
-# 攻撃辞典の設計
+# 攻撃辞典
 
-すべて未執筆。下の索引から候補番号を引き、対応表で前提記事を探します。リンク先は章の計画です。番号は索引キーで、本文は記事IDで一元管理します。影響は条件次第で生じ得るものです。
+対象・影響・原因から番号を選び、[対応表](#対応表)で関連記事を開きます。個別の辞典記事は未収録です。番号は索引キーで、本文は記事IDで一元管理します。影響は条件次第で生じ得るものです。
 
 ## 対象別
 
@@ -55,17 +55,17 @@
 
 | 番号 | 行為 | 弱点 | 目的の例 | 関連記事 |
 | --- | --- | --- | --- | --- |
-| K01 | 企業をまたぐ閲覧 | 対象ごとの認可漏れ | 他社の金額を知る | [API-007](../handbook/06-api-security/README.md) |
-| K02 | 表示への命令の混入 | 出力文脈の取り違え | 利用者の操作を変える | [WEB-004](../handbook/05-web-security/README.md) |
-| K03 | 代理処理の悪用 | 依頼元の権限確認漏れ | 非公開資料を読む | [IAM-005](../handbook/04-identity/README.md) |
-| K04 | 通知の重複要求 | 状態更新が非原子的 | 重複精算を得る | [API-009](../handbook/06-api-security/README.md) |
-| K05 | 大量要求 | 処理量の上限漏れ | 業務を妨げる | [NET-009](../handbook/02-networking/README.md) |
-| K06 | 偽の本人確認依頼 | 確認経路が単一 | 本人を装う | [ORG-001](../handbook/14-organizational-security/README.md) |
-| K07 | 依存物のすり替え | 取得元が未固定 | 配布物を変える | [SC-002](../handbook/10-supply-chain/README.md) |
-| K08 | 不正なメモリ参照の悪用 | 範囲検査の欠落 | 処理を妨げる | [OS-005](../handbook/01-operating-systems/README.md) |
-| K09 | 外部文書による指示の混入 | 提案を無条件で実行 | 保存内容を消す | [AI-001](../handbook/13-ai-security/README.md) |
-| K10 | 監査記録の消去 | 記録者に削除も許可 | 変更を隠す | [IR-001](../handbook/12-incident-response/README.md) |
-| K11 | 復元処理の悪用 | 信頼できない型を復元 | 処理を変える | [API-006](../handbook/06-api-security/README.md) |
+| K01 | 企業をまたぐ閲覧 | 対象ごとの認可漏れ | 他社の金額を知る | [API-007](../handbook/06-api-security/API-007.md) |
+| K02 | 表示への命令の混入 | 出力文脈の取り違え | 利用者の操作を変える | [WEB-004](../handbook/05-web-security/WEB-004.md) |
+| K03 | 代理処理の悪用 | 依頼元の権限確認漏れ | 非公開資料を読む | [IAM-005](../handbook/04-identity/IAM-005.md) |
+| K04 | 通知の重複要求 | 状態更新が非原子的 | 重複精算を得る | [API-009](../handbook/06-api-security/API-009.md) |
+| K05 | 大量要求 | 処理量の上限漏れ | 業務を妨げる | [NET-009](../handbook/02-networking/NET-009.md) |
+| K06 | 偽の本人確認依頼 | 確認経路が単一 | 本人を装う | [ORG-001](../handbook/14-organizational-security/ORG-001.md) |
+| K07 | 依存物のすり替え | 取得元が未固定 | 配布物を変える | [SC-002](../handbook/10-supply-chain/SC-002.md) |
+| K08 | 不正なメモリ参照の悪用 | 範囲検査の欠落 | 処理を妨げる | [OS-005](../handbook/01-operating-systems/OS-005.md) |
+| K09 | 外部文書による指示の混入 | 提案を無条件で実行 | 保存内容を消す | [AI-001](../handbook/13-ai-security/AI-001.md) |
+| K10 | 監査記録の消去 | 記録者に削除も許可 | 変更を隠す | [IR-001](../handbook/12-incident-response/IR-001.md) |
+| K11 | 復元処理の悪用 | 信頼できない型を復元 | 処理を変える | [API-006](../handbook/06-api-security/API-006.md) |
 
 遠隔コード実行（Remote Code Execution、RCE）は離れた場所からコードを実行できるという能力を指します。K08とK11で遠隔入力が届き、実行に至る条件がそろった場合の影響として扱います。実行主体の権限と、到達できない資産も記します。
 

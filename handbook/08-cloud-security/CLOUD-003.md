@@ -16,11 +16,13 @@
 
 同じ配信サービスが両社を扱う場合、閲覧資格の確認と応答の再利用条件も必要です。
 
-## 参考資料
+## 関連資料
 
-[CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)、[RFC 9111](https://www.rfc-editor.org/rfc/rfc9111)
+前提記事　[CLOUD-002 到達性の制御](../../handbook/08-cloud-security/CLOUD-002.md)
 
-業務例は[構成C](../../architectures/C.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)、[RFC 9111](https://www.rfc-editor.org/rfc/rfc9111)
+
+業務例は[構成C](../../architectures/C.md)を基にした仮定です。[資料台帳](../../references/README.md#part-8)に確認日を記載しています。
 
 ---
 

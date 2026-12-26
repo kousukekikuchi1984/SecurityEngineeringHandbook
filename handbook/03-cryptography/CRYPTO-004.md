@@ -10,17 +10,19 @@
 
 ## 確認問題
 
-署名の検証が成功したら、署名者に支払いの決裁権があると言えますか。
+署名の検証で、支払いの決裁権まで分かりますか。
 
 ### 解答と根拠
 
 鍵と署名の関係だけでは役職は決まりません。鍵の持ち主と業務上の権限も確認します。
 
-## 参考資料
+## 関連資料
 
-[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)
+前提記事　[CRYPTO-003 共通鍵で守る通信](../../handbook/03-cryptography/CRYPTO-003.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-3)に確認日を記載しています。
 
 ---
 

@@ -16,11 +16,13 @@
 
 相手が判断基準まで決めてしまいます。接続する側が事前に得た設定や要求先から期待値を決めます。
 
-## 参考資料
+## 関連資料
 
-[RFC 9525](https://www.rfc-editor.org/rfc/rfc9525)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)
+前提記事　[CRYPTO-004 公開鍵と署名](../../handbook/03-cryptography/CRYPTO-004.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[RFC 9525](https://www.rfc-editor.org/rfc/rfc9525)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-3)に確認日を記載しています。
 
 ---
 

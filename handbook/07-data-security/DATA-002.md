@@ -16,11 +16,13 @@ PostgreSQLの行レベルセキュリティ（RLS）では、表への操作権�
 
 変更前に見える行と変更後に許す行の条件を分けます。企業の書き換えが拒否され、保存内容が元のままかを確認します。
 
-## 参考資料
+## 関連資料
 
-[PostgreSQL 17 5.9](https://www.postgresql.org/docs/17/ddl-rowsecurity.html)、[OWASP Multi-Tenant Security](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)
+前提記事　[DATA-001 分類と保持期間](../../handbook/07-data-security/DATA-001.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[PostgreSQL 17 5.9](https://www.postgresql.org/docs/17/ddl-rowsecurity.html)、[OWASP Multi-Tenant Security](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-7)に確認日を記載しています。
 
 ---
 

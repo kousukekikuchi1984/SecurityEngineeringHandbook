@@ -16,11 +16,13 @@
 
 影響範囲、暫定対策、期限、再確認者を残します。条件が満たされなければ判断を見直します。
 
-## 参考資料
+## 関連資料
 
-[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[OWASP Threat Modeling](https://owasp.org/www-community/Threat_Modeling)
+前提記事　[ARCH-007 形式仕様による検証](../../handbook/11-security-architecture/ARCH-007.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[OWASP Threat Modeling](https://owasp.org/www-community/Threat_Modeling)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-11)に確認日を記載しています。
 
 ---
 

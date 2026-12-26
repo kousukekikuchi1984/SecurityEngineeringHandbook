@@ -16,11 +16,13 @@ STRIDEは、なりすまし、改ざん、否認、情報漏えい、サービ�
 
 誰が確定したかを後から確かめにくく、否認への備えが弱まります。署名や権限とは別に記録の完全性も調べます。
 
-## 参考資料
+## 関連資料
 
-[Microsoft STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats)、[Schneier Attack Trees 1999](https://www.schneier.com/academic/archives/1999/12/attack_trees.html)
+前提記事　[ARCH-001 モデルの範囲](../../handbook/11-security-architecture/ARCH-001.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[Microsoft STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats)、[Schneier Attack Trees 1999](https://www.schneier.com/academic/archives/1999/12/attack_trees.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-11)に確認日を記載しています。
 
 ---
 

@@ -16,11 +16,13 @@
 
 古い許可だけでは両立しません。確定時に最新の権限を確認し、確認不能時に処理が止まる負担も記録します。
 
-## 参考資料
+## 関連資料
 
-[OWASP Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)、[NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final)
+前提記事　[ARCH-005 多層防御の設計](../../handbook/11-security-architecture/ARCH-005.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[OWASP Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)、[NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-11)に確認日を記載しています。
 
 ---
 

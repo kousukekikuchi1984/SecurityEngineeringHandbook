@@ -16,11 +16,13 @@
 
 平文を残す必要はありません。旧設定で本人確認できたログイン時に、新設定で保存し直す運用が考えられます。
 
-## 参考資料
+## 関連資料
 
-[OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
+前提記事　[CRYPTO-006 TLSの保証](../../handbook/03-cryptography/CRYPTO-006.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-3)に確認日を記載しています。
 
 ---
 
