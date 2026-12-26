@@ -276,3 +276,17 @@
 | [IR-004](../handbook/12-incident-response/IR-004.md) | 影響調査、隔離、原因の除去 | [NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)、[OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) |
 | [IR-005](../handbook/12-incident-response/IR-005.md) | 災害復旧、RTO、RPOと事業継続 | [NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)、[PostgreSQL 17 Backup](https://www.postgresql.org/docs/17/backup.html) |
 | [IR-006](../handbook/12-incident-response/IR-006.md) | ポストモーテムと再発防止 | [NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
+
+## [M12] 13 AIエージェント
+
+2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
+
+| 記事 | 参照テーマ | 資料 |
+| --- | --- | --- |
+| [AI-001](../handbook/13-ai-security/AI-001.md) | LLM、指示とデータ、直接・間接のプロンプト注入 | [OWASP LLM Prompt Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html)、[OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) |
+| [AI-002](../handbook/13-ai-security/AI-002.md) | RAG、コンテキストの秘密と記憶の完全性 | [OWASP RAG Security](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html)、[OWASP LLM Prompt Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) |
+| [AI-003](../handbook/13-ai-security/AI-003.md) | MCP、クライアントとサーバーの境界 | [MCP 2025-06-18 Tools](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)、[OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) |
+| [AI-004](../handbook/13-ai-security/AI-004.md) | エージェント間の委譲、Capabilityとサンドボックス | [OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)、[AWS IAM Confused deputy](https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html) |
+| [AI-005](../handbook/13-ai-security/AI-005.md) | 承認対象と実行内容の一致、方針の強制 | [MCP 2025-06-18 Tools](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)、[OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) |
+| [AI-006](../handbook/13-ai-security/AI-006.md) | ワークフローの脅威モデルと監査可能性 | [OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
+| [AI-007](../handbook/13-ai-security/AI-007.md) | AI生成コードとモデルの供給網 | [OWASP LLM03 2025](https://genai.owasp.org/llmrisk/llm032025-supply-chain/)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) |
