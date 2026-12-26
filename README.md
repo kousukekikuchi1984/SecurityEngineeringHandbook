@@ -20,7 +20,7 @@ Webアプリの開発経験があれば始められます。セキュリティ�
 
 - 企業をまたぐ閲覧を防ぎたいときは、[主体](handbook/00-fundamentals/FUND-002.md)から[認可漏れ](handbook/06-api-security/API-007.md)、[保存先での制限](handbook/07-data-security/DATA-002.md)へ進みます。
 - 本番に届く変更を確認するなら、[構成D](architectures/D.md)を開き、[配備の身元](handbook/10-supply-chain/SC-004.md)と[成果物の照合](handbook/10-supply-chain/SC-007.md)を比べます。
-- 全体を復習するときは、[公式報告の読解](handbook/15-synthesis/LAB-001.md)から[総合演習](exercises/part-15.md)へ進みます。
+- 全体を復習するときは、[公式報告の読解](handbook/15-synthesis/LAB-001.md)から[設計の総合演習](exercises/part-15.md)へ進みます。最後に[最悪の一日](exercises/worst-day.md)で、月末の復旧会議を指揮してください。
 
 ## 執筆に参加する
 
