@@ -49,8 +49,8 @@ flowchart TD
   N7["Backend API"] -->|セッション照会| N10["Redis"]
   N7["Backend API"] -->|添付を保存| N11["Object Storage"]
   N7["Backend API"] -->|企業と通知ID| N12["Message Queue"]
-  N12["Message Queue"] -->|通知IDを配送| N13["Background Worker"]
-  N13["Background Worker"] -->|送信対象だけを照会| N9["PostgreSQL"]
+  N12["Message Queue"] -->|企業と通知IDを配送| N13["Background Worker"]
+  N13["Background Worker"] -->|企業と通知IDで照会| N9["PostgreSQL"]
   N13["Background Worker"] -->|最小限の通知| N14["External API"]
 ```
 
@@ -63,5 +63,60 @@ flowchart TD
 ## 防御と復旧
 
 企業と通知IDを組にして照合し、重複送信を抑える。送信記録と承認履歴が合わなければ配送を止め、未送信分を再照合する。
+
+## 読解ガイド　画面を閉じた後も企業を区別する
+
+甲社と乙社の両方に通知番号7があるとします。甲社の承認者は画面を閉じました。後で動く通知処理は、どちらの7番を送ればよいのでしょうか。
+
+最初の図の矢印は利用者の要求が届く経路です。二つ目の図はBackend APIを起点に、保存や配送のために渡す情報を示します。矢印をたどるときは「利用者の要求を受けた時点」と「通知を届ける時点」を分けてください。
+
+### 三つの番号を混同しない
+
+- 企業の識別子（ID）は、どの企業のデータを扱うかを示します。
+- 請求書番号は企業内の原本を指します。
+- 通知IDは企業内の送信依頼を指します。同じ請求書について、別の通知を出すこともあります。
+
+以下は甲社の42番について通知7を予約する例です。矢印は依頼または照合結果を示します。
+
+```mermaid
+sequenceDiagram
+    participant A as Backend API
+    participant P as PostgreSQL
+    participant Q as Message Queue
+    participant W as Background Worker
+    participant E as External API
+    A->>P: 甲社42番の承認と甲社の通知7を記録
+    P-->>A: 保存完了
+    A->>Q: 甲社、通知7
+    Q->>W: 甲社、通知7
+    W->>P: 甲社の通知7の状態と宛先を照会
+    P-->>W: 承認済み、甲社の登録先、未送信
+    W->>E: 確認した送信先へ通知
+```
+
+通知7だけを受け取っても企業は決まりません。さらに、組が正しくても予約後に承認が取り消される場合があります。そこで、送信直前に企業と通知IDを組にして、保存してある最新の承認状態と宛先を確認します。
+
+### 誰がどこで止めるか
+
+| 主体 | 許可する操作 | 拒否または保留する場所 |
+| --- | --- | --- |
+| 登録担当者 | 自社の下書きを申請する | Backend APIが登録者本人の承認を拒む |
+| 承認者 | 自社で別の人が登録した審査対象を承認する | Backend APIが他社の参照を拒み、保存先でも対象行を絞る |
+| 待ち行列への発行処理 | 保存が済んだ企業と通知IDの組を送る | 企業が未確定なら予約しない |
+| 通知処理 | 照合した宛先へ承認済みの通知を送る | 対象が見つからない、取り消し済み、送信済みなら送らない。結果不明なら保留する |
+
+この例では待ち行列へ書き込める処理を限定します。企業と通知IDの両方を別の有効な組に置き換えられる場合、組の存在確認だけでは元の依頼と一致するか分かりません。予約記録と送信記録も対応付けます。
+
+### 問い　甲社の通知7が二度届いたら
+
+一回目は送信先の受付まで確認済みです。二回目を受け取った通知処理はどうしますか。同時に乙社の通知7が届いたら、これも重複でしょうか。
+
+### 解答と根拠
+
+甲社の通知7は受付済みの記録に対応するため、再送しません。乙社の通知7は別の依頼です。乙社の承認状態と宛先を改めて照合します。番号だけを重複判定に使うと、正当な乙社の通知まで止まります。
+
+ここでは順に処理したと仮定しました。二つの処理が同時に未送信と判断する場合は別途検討が必要です。[障害に強い設計](../handbook/00-fundamentals/FUND-008.md)では送信結果が不明な場合を扱います。
+
+参考資料　[OWASP Multi-Tenant Security Cheat Sheet の企業の識別と操作の記録](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization Cheat Sheet の権限検査](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
 
 [構成一覧](README.md) · [全体目次](../CURRICULUM.md)
