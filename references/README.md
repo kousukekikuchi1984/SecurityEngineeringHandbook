@@ -92,3 +92,9 @@
 2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
 
 参考資料　[SLSA v1.1 Verifying Artifacts の来歴の検証と subject の照合](https://slsa.dev/spec/v1.1/verifying-artifacts)。
+
+## 図版E 構成Eの読解ガイド
+
+2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
+
+参考資料　[Model Context Protocol 2025-06-18, Server Tools の User Interaction Model](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)、[OWASP Authorization Cheat Sheet の要求ごとの権限確認](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
