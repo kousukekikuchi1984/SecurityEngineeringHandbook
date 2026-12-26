@@ -38,3 +38,9 @@
 | 信頼の前提が変わる箇所を図に示す | [OWASP, Threat Modeling Process](https://owasp.org/www-community/Threat_Modeling_Process) の Data Flow Diagrams、Privilege Boundary | オンライン版 | 照合済み |
 | 資源へのアクセスを実際に制限する強制点 | [NIST Glossary, Policy Enforcement Point](https://csrc.nist.gov/glossary/term/policy_enforcement_point) の SP 800-95 に由来する定義 | オンライン版 | 照合済み |
 | 要求ごとの権限確認、画面側の検査の限界 | [OWASP, Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) の Validate the Permissions on Every Request とクライアント側の検査に関する節 | オンライン版 | 照合済み |
+
+## FUND-004 脅威からリスクまで
+
+2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
+
+参考資料　[NIST SP 800-30 Rev. 1「Guide for Conducting Risk Assessments」第2章・第3章の脅威、脆弱性、可能性、影響](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf)、[OWASP Threat Modeling Process の脅威分析](https://owasp.org/www-community/Threat_Modeling_Process)。
