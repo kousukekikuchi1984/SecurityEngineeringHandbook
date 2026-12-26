@@ -74,3 +74,9 @@
 2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
 
 参考資料　[OWASP Threat Modeling Process の Data Flow Diagrams](https://owasp.org/www-community/Threat_Modeling_Process)、[OWASP Authorization Cheat Sheet の対象ごとの権限確認](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
+
+## 図版B 構成Bの読解ガイド
+
+2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
+
+参考資料　[OWASP Multi-Tenant Security Cheat Sheet の企業の識別と操作の記録](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization Cheat Sheet の権限検査](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
