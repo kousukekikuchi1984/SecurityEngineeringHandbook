@@ -12,4 +12,5 @@
 | 実行環境を隔離する | コンテナ | [CTR-003](../handbook/09-container-security/CTR-003.md) |
 | 配備対象を照合する | 配備前 | [SC-007](../handbook/10-supply-chain/SC-007.md) |
 | 操作を追跡する | 監査先 | [IR-001](../handbook/12-incident-response/IR-001.md) |
+| 管理基盤の停止中も復旧できるようにする | 独立した復旧環境 | [IR-005](../handbook/12-incident-response/IR-005.md#サイバーレジリエンス) |
 | 承認と実行を結び付ける | ツール実行前 | [AI-005](../handbook/13-ai-security/AI-005.md) |

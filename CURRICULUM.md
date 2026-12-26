@@ -16,7 +16,7 @@
 | [09 コンテナと仮想化](handbook/09-container-security/README.md) | M8 | CTR-001〜CTR-005 | コンテナから影響が及ぶ範囲を評価する | イメージから実行まで、カーネルの共有、実行権限の制限、Kubernetesの管理権限、Podの隔離 |
 | [10 ソフトウェアの供給網](handbook/10-supply-chain/README.md) | M9 | SC-001〜SC-007 | 本番に届く変更の出所を追う | 変更の承認、依存先の決定、ビルドの信頼境界、配備の身元、構成の追跡、検査の選択、成果物の検証 |
 | [11 設計と脅威モデリング](handbook/11-security-architecture/README.md) | M10 | ARCH-001〜ARCH-008 | 設計判断の根拠をレビューに残す | モデルの範囲、脅威の洗い出し、要件への変換、権限検査の設計、多層防御の設計、分散処理の保証、形式仕様による検証、設計レビュー |
-| [12 検知と復旧](handbook/12-incident-response/README.md) | M11 | IR-001〜IR-006 | 検知から復旧判定までの判断を記録する | 監査証跡、監視と通知、[ARTEXなどAIを使う攻撃への防御](handbook/12-incident-response/IR-002.md#artexを使う攻撃に監視を増やすだけで間に合うか)、[ディセプション技術](handbook/12-incident-response/IR-002.md#ディセプション技術で何を検知できるか)、初動判断、封じ込めと根絶、復旧の目標、事後検証 |
+| [12 検知と復旧](handbook/12-incident-response/README.md) | M11 | IR-001〜IR-006 | 検知から復旧判定までの判断を記録する | 監査証跡、監視と通知、[ARTEXなどAIを使う攻撃への防御](handbook/12-incident-response/IR-002.md#artexを使う攻撃に監視を増やすだけで間に合うか)、[ディセプション技術](handbook/12-incident-response/IR-002.md#ディセプション技術で何を検知できるか)、初動判断、封じ込めと根絶、復旧の目標、[サイバーレジリエンス](handbook/12-incident-response/IR-005.md#サイバーレジリエンス)、事後検証 |
 | [13 AIエージェント](handbook/13-ai-security/README.md) | M12 | AI-001〜AI-007 | 提案から実行までの権限を制限する | モデルを信頼する範囲、検索と記憶、ツールの呼び出し、代理実行、人による承認、処理全体の監査、生成物の受け入れ |
 | [14 人と組織](handbook/14-organizational-security/README.md) | M13 | ORG-001〜ORG-004 | 責任と相談経路を設計に含める | 人への働きかけ、内部者と物理的境界、組織の意思決定、脆弱性の受付 |
 | [15 事例研究と総合演習](handbook/15-synthesis/README.md) | M14 | LAB-001〜LAB-003 | 未知の技術を含む設計を評価する | 公開報告の読み解き、請求書サービスの設計審査、復旧の机上演習 |
