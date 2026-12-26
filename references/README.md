@@ -98,3 +98,9 @@
 2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
 
 参考資料　[Model Context Protocol 2025-06-18, Server Tools の User Interaction Model](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)、[OWASP Authorization Cheat Sheet の要求ごとの権限確認](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
+
+## 演習01 企業追加時の権限表
+
+2026-12-26に執筆担当のCodexが照合済み。独立レビュー待ち。構成、数値、業務上の判断は架空の例です。版番号のないウェブ資料は確認日のオンライン版です。
+
+参考資料　[OWASP Multi-Tenant Security Cheat Sheet の企業の識別と分離](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization Cheat Sheet の要求ごとの権限確認と試験](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
