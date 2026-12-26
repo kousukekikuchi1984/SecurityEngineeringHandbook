@@ -36,3 +36,29 @@ const _: () = {
     assert!(!step(cancelled, Send, false).1);
     assert!(step(cancelled, Send, true).1);
 };
+
+// 一申請に一つの配送枠を持つ。送信と枠の消費は同じ遷移で起こる。
+const fn explore(state: State, used: bool, remaining: usize, consume: bool) -> bool {
+    if remaining == 0 {
+        return true;
+    }
+    let actions = [Approve, Cancel, Send];
+    let mut i = 0;
+    while i < actions.len() {
+        let (next, allowed) = step(state, actions[i], false);
+        let sent = allowed && !(consume && used);
+        if sent && (used || !matches!(state, Approved)) {
+            return false;
+        }
+        if !explore(next, used || sent, remaining - 1, consume) {
+            return false;
+        }
+        i += 1;
+    }
+    true
+}
+
+const _: () = {
+    assert!(explore(Pending, false, 5, true));
+    assert!(!explore(Pending, false, 5, false));
+};
