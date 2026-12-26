@@ -16,11 +16,13 @@
 
 処理が動く間は新たな資格で不要な秘密も取得し得ます。対象を絞って拒否例を試します。
 
-## 参考資料
+## 関連資料
 
-[EC2 IMDSv2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html)、[OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
+前提記事　[CLOUD-003 公開経路](../../handbook/08-cloud-security/CLOUD-003.md)
 
-業務例は[構成C](../../architectures/C.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[EC2 IMDSv2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html)、[OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
+
+業務例は[構成C](../../architectures/C.md)を基にした仮定です。[資料台帳](../../references/README.md#part-8)に確認日を記載しています。
 
 ---
 

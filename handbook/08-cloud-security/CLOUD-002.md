@@ -8,6 +8,20 @@
 
 受付から業務処理、業務処理から保存先という二つの接続を分け、往路と戻りの規則を照合します。接続できることはデータを読める条件の一部です。
 
+## 要求と応答の経路
+
+矢印は保存先への接続で通信が進む向きです。区画の規則を簡略化して描いています。
+
+```mermaid
+flowchart TD
+    A[業務処理] -->|要求| B[区画の境界]
+    B -->|許可した要求| C[保存先]
+    C -->|応答| B
+    B -->|許可した応答| A
+```
+
+要求だけを許しても、戻りの経路で応答が止まれば呼び出しは完了しません。サービスの処理時間を疑う前に、両方向の記録を確認します。
+
 ## 確認問題
 
 保存先への到達を許したら、行の権限も確認済みでしょうか。
@@ -16,11 +30,13 @@
 
 通信の許可は請求書の所有企業を判断しません。保存先では接続の身元と行の制約を別に確認します。
 
-## 参考資料
+## 関連資料
 
-[Amazon VPC Security](https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html)
+前提記事　[CLOUD-001 管理権限の境界](../../handbook/08-cloud-security/CLOUD-001.md)
 
-業務例は[構成C](../../architectures/C.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[Amazon VPC Security](https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html)
+
+業務例は[構成C](../../architectures/C.md)を基にした仮定です。[資料台帳](../../references/README.md#part-8)に確認日を記載しています。
 
 ---
 

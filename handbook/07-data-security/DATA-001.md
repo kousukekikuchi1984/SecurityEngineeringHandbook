@@ -16,12 +16,14 @@
 
 検索用の索引や出力ファイルも対象です。原本を消す操作がどの複製に伝わるかを確かめます。
 
-## 参考資料
+## 関連資料
 
-[NIST Privacy Framework](https://www.nist.gov/privacy-framework)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
+前提記事　[API-012 失敗時の情報](../../handbook/06-api-security/API-012.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[NIST Privacy Framework](https://www.nist.gov/privacy-framework)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-7)に確認日を記載しています。
 
 ---
 
-[章の目次で前提を確認](README.md) · [章の目次](README.md) · [次へ　行へのアクセス](DATA-002.md) · [全体目次](../../CURRICULUM.md)
+[章の目次](README.md) · [次へ　行へのアクセス](DATA-002.md) · [全体目次](../../CURRICULUM.md)

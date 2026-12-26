@@ -1,6 +1,6 @@
 # 資料台帳
 
-確認日は日本時間。以下は編集時の参照資料です。記事別の照合結果は下に記録します。
+確認日は日本時間。以下は編集時の参照資料です。記事別の参照先を以下に記録します。テーマ欄は記事の範囲を示します。各資料がその欄の全項目を裏付けるとは限りません。主張ごとの再照合と判定は[初版レビュー](../docs/first-edition.md)で行います。
 
 | 資料 | 版 | 確認日 | 照合した範囲 |
 | --- | --- | --- | --- |
@@ -105,7 +105,9 @@
 
 参考資料　[OWASP Multi-Tenant Security Cheat Sheet の企業の識別と分離](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization Cheat Sheet の要求ごとの権限確認と試験](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
 
-## [M2] 01 コンピュータとOS
+## part-1
+
+[M2] 01 コンピュータとOS
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -114,12 +116,14 @@
 | [OS-001](../handbook/01-operating-systems/OS-001.md) | CPU、アドレス、スタックとヒープ | [OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf)、[Rust Book 4.1](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) |
 | [OS-002](../handbook/01-operating-systems/OS-002.md) | プロセス、スレッド、仮想メモリ | [Linux pthreads(7)](https://man7.org/linux/man-pages/man7/pthreads.7.html)、[OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) |
 | [OS-003](../handbook/01-operating-systems/OS-003.md) | ユーザー空間とシステムコール | [Linux syscalls(2)](https://man7.org/linux/man-pages/man2/syscalls.2.html)、[Linux path_resolution(7)](https://man7.org/linux/man-pages/man7/path_resolution.7.html) |
-| [OS-004](../handbook/01-operating-systems/OS-004.md) | 所有者、グループ、パーミッションとLinux Capabilities | [Linux path_resolution(7)](https://man7.org/linux/man-pages/man7/path_resolution.7.html) |
+| [OS-004](../handbook/01-operating-systems/OS-004.md) | 所有者、グループ、パーミッションとLinux Capabilities | [Linux capabilities(7)](https://man7.org/linux/man-pages/man7/capabilities.7.html)、[Linux path_resolution(7)](https://man7.org/linux/man-pages/man7/path_resolution.7.html) |
 | [OS-005](../handbook/01-operating-systems/OS-005.md) | 所有権、借用、unsafeの境界 | [Rust Book 4.1](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)、[Rust Book 20.1](https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html) |
 | [OS-006](../handbook/01-operating-systems/OS-006.md) | 並行更新と同期 | [Rust Book 16.3](https://doc.rust-lang.org/book/ch16-03-shared-state.html) |
 | [OS-007](../handbook/01-operating-systems/OS-007.md) | プロセス分離、サンドボックス、仮想化 | [Docker Engine Security](https://docs.docker.com/engine/security/)、[OSTEP Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) |
 
-## [M3] 02 通信経路とネットワーク
+## part-2
+
+[M3] 02 通信経路とネットワーク
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -135,7 +139,9 @@
 | [NET-008](../handbook/02-networking/NET-008.md) | 盗聴、改ざん、なりすましとFirewall、VPN、分割 | [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
 | [NET-009](../handbook/02-networking/NET-009.md) | DoS、DDoSと資源の上限 | [RFC 4732](https://www.rfc-editor.org/rfc/rfc4732) |
 
-## [M4] 03 暗号技術の使い方
+## part-3
+
+[M4] 03 暗号技術の使い方
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -150,7 +156,9 @@
 | [CRYPTO-007](../handbook/03-cryptography/CRYPTO-007.md) | ソルト、鍵導出関数（KDF）、照合コスト | [OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) |
 | [CRYPTO-008](../handbook/03-cryptography/CRYPTO-008.md) | KMS、HSM、ローテーションと廃棄 | [OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)、[OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) |
 
-## [M5] 04 主体とアクセス管理
+## part-4
+
+[M5] 04 主体とアクセス管理
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -166,7 +174,9 @@
 | [IAM-008](../handbook/04-identity/IAM-008.md) | APIキー、サービスアカウント、ワークロードID | [OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)、[AWS IAM Best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
 | [IAM-009](../handbook/04-identity/IAM-009.md) | テナント所属と資源所有者 | [OWASP Multi-Tenant Security](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) |
 
-## [M6] 05 ブラウザとWeb
+## part-5
+
+[M6] 05 ブラウザとWeb
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -180,7 +190,9 @@
 | [WEB-006](../handbook/05-web-security/WEB-006.md) | オープンリダイレクトと戻り先 | [OWASP Redirects](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html) |
 | [WEB-007](../handbook/05-web-security/WEB-007.md) | アップロード、配信元、ダウンロード | [OWASP File Upload](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html)、[OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) |
 
-## [M7] 06 アプリケーションとAPI
+## part-6
+
+[M7] 06 アプリケーションとAPI
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -199,7 +211,9 @@
 | [API-011](../handbook/06-api-security/API-011.md) | WebSocketとWebhook | [OWASP WebSocket](https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html)、[GitHub Webhooks](https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks) |
 | [API-012](../handbook/06-api-security/API-012.md) | 例外、エラー応答と機密情報 | [OWASP Error Handling](https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
 
-## [M7] 07 データとデータベース
+## part-7
+
+[M7] 07 データとデータベース
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -211,7 +225,9 @@
 | [DATA-004](../handbook/07-data-security/DATA-004.md) | 転送時と保存時の暗号化、マスキング | [OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
 | [DATA-005](../handbook/07-data-security/DATA-005.md) | バックアップ、復元と保持方針 | [PostgreSQL 17 Backup](https://www.postgresql.org/docs/17/backup.html)、[NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf) |
 
-## [M8] 08 クラウド基盤
+## part-8
+
+[M8] 08 クラウド基盤
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -223,7 +239,9 @@
 | [CLOUD-004](../handbook/08-cloud-security/CLOUD-004.md) | サーバーレス、インスタンスメタデータ、秘密管理 | [EC2 IMDSv2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html)、[OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) |
 | [CLOUD-005](../handbook/08-cloud-security/CLOUD-005.md) | Infrastructure as Code、設定のずれ、監査ログ | [CloudFormation Drift](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html)、[AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
 
-## [M8] 09 コンテナと仮想化
+## part-9
+
+[M8] 09 コンテナと仮想化
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -235,7 +253,9 @@
 | [CTR-004](../handbook/09-container-security/CTR-004.md) | 制御面、サービスアカウントとRBAC | [Kubernetes RBAC](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) |
 | [CTR-005](../handbook/09-container-security/CTR-005.md) | Pod SecurityとNetwork Policy | [Kubernetes Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)、[Kubernetes Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) |
 
-## [M9] 10 ソフトウェアの供給網
+## part-10
+
+[M9] 10 ソフトウェアの供給網
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -249,7 +269,9 @@
 | [SC-006](../handbook/10-supply-chain/SC-006.md) | 秘密の検出、SAST、DASTの対象と限界 | [OWASP Source Code Analysis](https://owasp.org/www-community/Source_Code_Analysis_Tools)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[OWASP Software Supply Chain Security](https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html) |
 | [SC-007](../handbook/10-supply-chain/SC-007.md) | 署名、来歴、再現可能ビルド、SLSA | [SLSA v1.1 Verifying artifacts](https://slsa.dev/spec/v1.1/verifying-artifacts)、[Reproducible Builds Definition](https://reproducible-builds.org/docs/definition/) |
 
-## [M10] 11 設計と脅威モデリング
+## part-11
+
+[M10] 11 設計と脅威モデリング
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -264,7 +286,9 @@
 | [ARCH-007](../handbook/11-security-architecture/ARCH-007.md) | 状態遷移、不変条件と反例 | [PlusCal Tutorial 6](https://lamport.azurewebsites.net/tla/tutorial/session6.html) |
 | [ARCH-008](../handbook/11-security-architecture/ARCH-008.md) | 証拠、残存リスクと担当者 | [NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[OWASP Threat Modeling](https://owasp.org/www-community/Threat_Modeling) |
 
-## [M11] 12 検知と復旧
+## part-12
+
+[M11] 12 検知と復旧
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -277,7 +301,9 @@
 | [IR-005](../handbook/12-incident-response/IR-005.md) | 災害復旧、RTO、RPOと事業継続 | [NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)、[PostgreSQL 17 Backup](https://www.postgresql.org/docs/17/backup.html) |
 | [IR-006](../handbook/12-incident-response/IR-006.md) | ポストモーテムと再発防止 | [NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
 
-## [M12] 13 AIエージェント
+## part-13
+
+[M12] 13 AIエージェント
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -291,7 +317,9 @@
 | [AI-006](../handbook/13-ai-security/AI-006.md) | ワークフローの脅威モデルと監査可能性 | [OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)、[OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) |
 | [AI-007](../handbook/13-ai-security/AI-007.md) | AI生成コードとモデルの供給網 | [OWASP LLM03 2025](https://genai.owasp.org/llmrisk/llm032025-supply-chain/)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) |
 
-## [M13] 14 人と組織
+## part-14
+
+[M13] 14 人と組織
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 
@@ -302,7 +330,9 @@
 | [ORG-003](../handbook/14-organizational-security/ORG-003.md) | ガバナンス、方針、リスク管理、コンプライアンス | [NIST CSF 2.0](https://www.nist.gov/cyberframework)、[NIST SP 800-30 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf) |
 | [ORG-004](../handbook/14-organizational-security/ORG-004.md) | 報告、調整、公表と責任分担 | [OWASP Vulnerability Disclosure](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) |
 
-## [M14] 15 事例研究と総合演習
+## part-15
+
+[M14] 15 事例研究と総合演習
 
 2026-12-26に執筆担当のCodexが下記資料を参照。版の明記がないものは確認日のオンライン版です。照合範囲は各資料に対応する概念に限ります。例題と採点基準は本書独自の設計で、独立レビューは未了です。
 

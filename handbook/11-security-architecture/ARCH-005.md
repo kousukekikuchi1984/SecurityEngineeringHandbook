@@ -16,11 +16,13 @@
 
 管理権限を失ったとき両方が影響を受け得ます。変更承認の分離や別管理の監査記録を検討します。
 
-## 参考資料
+## 関連資料
 
-[NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final)、[NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
+前提記事　[ARCH-004 権限検査の設計](../../handbook/11-security-architecture/ARCH-004.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final)、[NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-11)に確認日を記載しています。
 
 ---
 

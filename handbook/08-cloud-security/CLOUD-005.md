@@ -16,11 +16,13 @@
 
 その後の変更や経路も関係します。現在の設定と想定した通信試験の結果を突き合わせます。
 
-## 参考資料
+## 関連資料
 
-[CloudFormation Drift](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html)、[AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
+前提記事　[CLOUD-004 実行時の秘密](../../handbook/08-cloud-security/CLOUD-004.md)
 
-業務例は[構成C](../../architectures/C.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[CloudFormation Drift](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html)、[AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
+
+業務例は[構成C](../../architectures/C.md)を基にした仮定です。[資料台帳](../../references/README.md#part-8)に確認日を記載しています。
 
 ---
 

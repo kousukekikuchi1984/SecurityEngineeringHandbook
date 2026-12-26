@@ -16,11 +16,13 @@
 
 前後の値を予想できるので適しません。閲覧権限の確認と、引き換えに必要な秘密の管理を設計します。
 
-## 参考資料
+## 関連資料
 
-[OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)、[RFC 5116](https://www.rfc-editor.org/rfc/rfc5116)
+前提記事　[CRYPTO-001 暗号の目的](../../handbook/03-cryptography/CRYPTO-001.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)、[RFC 5116](https://www.rfc-editor.org/rfc/rfc5116)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-3)に確認日を記載しています。
 
 ---
 

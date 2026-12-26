@@ -16,11 +16,13 @@
 
 誤って選んだ本文もそのまま保護されて届きます。対象企業の確認は送信前に行います。
 
-## 参考資料
+## 関連資料
 
-[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)
+前提記事　[CRYPTO-005 証明書と信頼の起点](../../handbook/03-cryptography/CRYPTO-005.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-3)に確認日を記載しています。
 
 ---
 

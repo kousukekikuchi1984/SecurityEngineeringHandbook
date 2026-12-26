@@ -16,11 +16,13 @@
 
 検査を呼ばずに保存できる処理が残れば保証は崩れます。保存権限のある主体から経路を逆にたどります。
 
-## 参考資料
+## 関連資料
 
-[NIST Glossary Reference Monitor](https://csrc.nist.gov/glossary/term/reference_monitor)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
+前提記事　[ARCH-003 要件への変換](../../handbook/11-security-architecture/ARCH-003.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[NIST Glossary Reference Monitor](https://csrc.nist.gov/glossary/term/reference_monitor)、[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[NIST SP 800-53 Rev.5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-11)に確認日を記載しています。
 
 ---
 

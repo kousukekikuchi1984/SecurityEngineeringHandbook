@@ -16,11 +16,13 @@
 
 関連データ自体は暗号化の対象外です。外部に見せられない値は置き場所を見直します。
 
-## 参考資料
+## 関連資料
 
-[RFC 5116](https://www.rfc-editor.org/rfc/rfc5116)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)
+前提記事　[CRYPTO-002 乱数の用途](../../handbook/03-cryptography/CRYPTO-002.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[RFC 5116](https://www.rfc-editor.org/rfc/rfc5116)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-3)に確認日を記載しています。
 
 ---
 

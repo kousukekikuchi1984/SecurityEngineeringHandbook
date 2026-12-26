@@ -16,12 +16,14 @@
 
 本番に触れない開発者にも原本が届き得ます。合成データを使い、本番資格も共有しない設計を選びます。
 
-## 参考資料
+## 関連資料
 
-[AWS Shared Responsibility](https://aws.amazon.com/compliance/shared-responsibility-model/)、[AWS IAM Best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+前提記事　[IAM-009 企業別の権限](../../handbook/04-identity/IAM-009.md)、[NET-009 通信量と可用性](../../handbook/02-networking/NET-009.md)
 
-業務例は[構成C](../../architectures/C.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[AWS Shared Responsibility](https://aws.amazon.com/compliance/shared-responsibility-model/)、[AWS IAM Best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+
+業務例は[構成C](../../architectures/C.md)を基にした仮定です。[資料台帳](../../references/README.md#part-8)に確認日を記載しています。
 
 ---
 
-[章の目次で前提を確認](README.md) · [章の目次](README.md) · [次へ　到達性の制御](CLOUD-002.md) · [全体目次](../../CURRICULUM.md)
+[章の目次](README.md) · [次へ　到達性の制御](CLOUD-002.md) · [全体目次](../../CURRICULUM.md)

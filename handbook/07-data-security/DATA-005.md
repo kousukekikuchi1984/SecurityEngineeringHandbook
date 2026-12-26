@@ -8,6 +8,21 @@
 
 隔離先で復元し、復元点より後の削除記録と権限変更を照合します。必要な処理を反映してから検索索引を作り直し、公開前に閲覧試験を行います。
 
+## 復元後に公開を待つ理由
+
+矢印は復元に使う情報の流れです。削除記録の保管先は原本の復元先と分けています。
+
+```mermaid
+flowchart TD
+    A[月曜の保存状態] -->|復元| B[隔離した原本]
+    C[火曜の削除記録] -->|削除を反映| B
+    B -->|再構築| D[検索索引]
+    B -->|原本の確認| E[公開の判定]
+    D -->|検索結果の確認| E
+```
+
+隔離先にデータが戻った段階では、削除前の情報を含みます。原本だけを直しても、古い索引をそのまま公開すれば情報が残り得ます。
+
 ## 確認問題
 
 削除記録も同じ時点に巻き戻ったら、何が判断できませんか。
@@ -16,11 +31,13 @@
 
 どの原本を再び除くべきか分かりません。復元対象とは別に必要最小限の変更記録を保全する案を検討します。
 
-## 参考資料
+## 関連資料
 
-[PostgreSQL 17 Backup](https://www.postgresql.org/docs/17/backup.html)、[NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)
+前提記事　[DATA-004 複製先の保護](../../handbook/07-data-security/DATA-004.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[PostgreSQL 17 Backup](https://www.postgresql.org/docs/17/backup.html)、[NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-7)に確認日を記載しています。
 
 ---
 

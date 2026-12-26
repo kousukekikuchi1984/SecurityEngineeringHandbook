@@ -16,12 +16,14 @@
 
 表示に必要な値が戻せません。保存の必要性を確かめたうえで、復号できる権限を絞ります。
 
-## 参考資料
+## 関連資料
 
-[OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+前提記事　[NET-009 通信量と可用性](../../handbook/02-networking/NET-009.md)
 
-業務例は[構成B](../../architectures/B.md)を基にした仮定です。[照合記録](../../references/README.md)に確認日を記載しています。
+出典　[OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+
+業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-3)に確認日を記載しています。
 
 ---
 
-[章の目次で前提を確認](README.md) · [章の目次](README.md) · [次へ　乱数の用途](CRYPTO-002.md) · [全体目次](../../CURRICULUM.md)
+[章の目次](README.md) · [次へ　乱数の用途](CRYPTO-002.md) · [全体目次](../../CURRICULUM.md)
