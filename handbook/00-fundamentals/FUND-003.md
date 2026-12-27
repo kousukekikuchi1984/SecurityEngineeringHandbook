@@ -16,9 +16,9 @@
 
 ## 境界と、処理を止める場所を図に書く
 
-データの受け渡しに伴って、相手や情報をどこまで信用できるかという前提が変わる場所を**信頼境界（trust boundary）**と呼びます。[OWASPのデータフロー図の解説](https://owasp.org/www-community/Threat_Modeling_Process)では、この変化を経路上に示します。
+データの受け渡しに伴って、相手や情報をどこまで信用できるかという前提が変わる場所を**信頼境界**（trust boundary）と呼びます。[OWASPのデータフロー図の解説](https://owasp.org/www-community/Threat_Modeling_Process)では、この変化を経路上に示します。
 
-一方、許可や拒否の判断を実際の処理に反映する箇所が**強制点（policy enforcement point）**です。[米国国立標準技術研究所（NIST）の用語集](https://csrc.nist.gov/glossary/term/policy_enforcement_point)にあるウェブサービスの定義にならい、ここでは請求書へのアクセスを実際に制限する処理を指します。
+一方、許可や拒否の判断を実際の処理に反映する箇所が**強制点**（policy enforcement point）です。[米国国立標準技術研究所（NIST）の用語集](https://csrc.nist.gov/glossary/term/policy_enforcement_point)にあるウェブサービスの定義にならい、ここでは請求書へのアクセスを実際に制限する処理を指します。
 
 まず、閲覧権限があるときの経路を見てください。矢印は要求と応答の向きです。①と②は前提が変わる境界を、各枠の中の「強制点」は処理を止められる箇所を示します。
 

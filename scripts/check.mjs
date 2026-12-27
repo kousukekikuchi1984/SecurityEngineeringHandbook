@@ -30,6 +30,9 @@ for (const [file, anchors] of pages) {
       anchors.add(slugger.slug(title))
     }
     for (const c of t.children ?? []) {
+      if (c.type === 'text' && c.content.includes('**')) {
+        assert.fail(file + ':' + ((t.map?.[0] ?? 0) + 1) + ' 太字の記号が本文に残っています')
+      }
       const url = c.attrGet('href') ?? c.attrGet('src')
       if (url) links.push([file,url])
     }
