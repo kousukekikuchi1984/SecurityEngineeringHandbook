@@ -32,4 +32,4 @@
 
 ---
 
-[CRYPTO-001](CRYPTO-001.md) · [章の目次](README.md) · [次へ　共通鍵で守る通信](CRYPTO-003.md) · [全体目次](../../CURRICULUM.md)
+[CRYPTO-001](CRYPTO-001.md) · [章の目次](README.md) · [次へ　共通鍵で守る保存データ](CRYPTO-003.md) · [全体目次](../../CURRICULUM.md)

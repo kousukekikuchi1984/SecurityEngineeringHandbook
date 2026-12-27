@@ -24,7 +24,7 @@
 
 ## 関連資料
 
-前提記事　[CRYPTO-003 共通鍵で守る通信](../../handbook/03-cryptography/CRYPTO-003.md)
+前提記事　[CRYPTO-003 共通鍵で守る保存データ](../../handbook/03-cryptography/CRYPTO-003.md)
 
 出典　[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)
 
