@@ -72,4 +72,6 @@ flowchart TD
 
 各項目は判断と根拠がそろえば2点、判断だけなら1点、未回答や誤りは0点です。
 
+[最後の総合演習「最悪の一日」へ](worst-day.md)
+
 [章の目次と参考記事](../handbook/15-synthesis/README.md) · [演習一覧](README.md)

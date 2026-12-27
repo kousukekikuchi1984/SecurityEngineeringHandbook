@@ -4,7 +4,7 @@
 
 先に読む章　[13 AIエージェント](../../handbook/13-ai-security/README.md)、[14 人と組織](../../handbook/14-organizational-security/README.md)
 
-上から順に読みます。Technical Review は技術レビュー中です。最後に[章末演習](../../exercises/part-15.md)で理解を確かめます。
+上から順に読みます。Technical Review は技術レビュー中です。[章末演習](../../exercises/part-15.md)を解き、最後に[最悪の一日](../../exercises/worst-day.md)で復旧会議を開きます。
 
 | ID | タイトル | 概要 | 前提ID | 到達目標 | 節目 | 状態 |
 | --- | --- | --- | --- | --- | --- | --- |

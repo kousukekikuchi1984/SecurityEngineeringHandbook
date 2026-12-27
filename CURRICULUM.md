@@ -19,7 +19,7 @@
 | [12 検知と復旧](handbook/12-incident-response/README.md) | M11 | IR-001〜IR-006 | 検知から復旧判定までの判断を記録する | 監査証跡、監視と通知、[ARTEXなどAIを使う攻撃への防御](handbook/12-incident-response/IR-002.md#artexを使う攻撃に監視を増やすだけで間に合うか)、[ディセプション技術](handbook/12-incident-response/IR-002.md#ディセプション技術で何を検知できるか)、初動判断、封じ込めと根絶、復旧の目標、[サイバーレジリエンス](handbook/12-incident-response/IR-005.md#サイバーレジリエンス)、事後検証 |
 | [13 AIエージェント](handbook/13-ai-security/README.md) | M12 | AI-001〜AI-007 | 提案から実行までの権限を制限する | モデルを信頼する範囲、検索と記憶、ツールの呼び出し、代理実行、人による承認、処理全体の監査、生成物の受け入れ |
 | [14 人と組織](handbook/14-organizational-security/README.md) | M13 | ORG-001〜ORG-004 | 責任と相談経路を設計に含める | 人への働きかけ、内部者と物理的境界、組織の意思決定、脆弱性の受付 |
-| [15 事例研究と総合演習](handbook/15-synthesis/README.md) | M14 | LAB-001〜LAB-003 | 未知の技術を含む設計を評価する | 公開報告の読み解き、請求書サービスの設計審査、復旧の机上演習 |
+| [15 事例研究と総合演習](handbook/15-synthesis/README.md) | M14 | LAB-001〜LAB-003 | 未知の技術を含む設計を評価する | 公開報告の読み解き、請求書サービスの設計審査、復旧の机上演習、[最悪の一日](exercises/worst-day.md) |
 
 ## どの章から読めるか
 
