@@ -136,9 +136,9 @@
 | [NET-001](../handbook/02-networking/NET-001.md) | OSI参照モデル、TCP/IP、Ethernet、ARP | [RFC 1122](https://www.rfc-editor.org/rfc/rfc1122)、[RFC 826](https://www.rfc-editor.org/rfc/rfc826) |
 | [NET-002](../handbook/02-networking/NET-002.md) | IP、DHCP、ルーティング、NAT、ICMP | [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131)、[RFC 3022](https://www.rfc-editor.org/rfc/rfc3022)、[RFC 1122](https://www.rfc-editor.org/rfc/rfc1122) |
 | [NET-003](../handbook/02-networking/NET-003.md) | TCPとUDP、再送と順序 | [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293)、[RFC 768](https://www.rfc-editor.org/rfc/rfc768) |
-| [NET-004](../handbook/02-networking/NET-004.md) | DNSの問い合わせとキャッシュ | [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034) |
+| [NET-004](../handbook/02-networking/NET-004.md) | DNSの問い合わせとキャッシュ | [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034)、[RFC 4033 §3](https://www.rfc-editor.org/rfc/rfc4033) |
 | [NET-005](../handbook/02-networking/NET-005.md) | 要求、応答、ヘッダー、キャッシュ | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110)、[RFC 9111 §5.2.2.5](https://www.rfc-editor.org/rfc/rfc9111.html) |
-| [NET-006](../handbook/02-networking/NET-006.md) | プロキシ、リバースプロキシ、負荷分散とHTTPS | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
+| [NET-006](../handbook/02-networking/NET-006.md) | プロキシ、リバースプロキシ、負荷分散とHTTPS | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[RFC 6797 §8](https://www.rfc-editor.org/rfc/rfc6797) |
 | [NET-007](../handbook/02-networking/NET-007.md) | HTTP/2、HTTP/3、QUIC | [RFC 9113](https://www.rfc-editor.org/rfc/rfc9113)、[RFC 9114](https://www.rfc-editor.org/rfc/rfc9114) |
 | [NET-008](../handbook/02-networking/NET-008.md) | 盗聴、改ざん、なりすましとFirewall、VPN、分割 | [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
 | [NET-009](../handbook/02-networking/NET-009.md) | DoS、DDoSと資源の上限 | [RFC 4732](https://www.rfc-editor.org/rfc/rfc4732) |
