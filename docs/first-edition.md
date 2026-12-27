@@ -20,7 +20,7 @@
 
 | 対象 | 確認できること | 今回の検査で判断できないこと |
 | --- | --- | --- |
-| [API-007](../handbook/06-api-security/API-007.md) | TypeScriptの10件の試験で閲覧と承認を検査。承認の拒否時は行と通知予約を比較する | 複数プロセスでの競合、停止後の復元 |
+| [API-007](../handbook/06-api-security/API-007.md) | TypeScriptの12件の試験で閲覧と承認を検査。承認の拒否時は行と通知予約を比較する | 複数プロセスでの競合、停止後の復元 |
 | [DATA-003](../handbook/07-data-security/DATA-003.md) | PostgreSQL 17のRead Committedで先行更新が確定した場合と取り消された場合を比較する | 説明用SQLは未実行。二接続での待機と更新件数、通知予約数は未確認 |
 | [ARCH-007](../handbook/11-security-architecture/ARCH-007.md) | Rustのコンパイル時に状態ごとの判定と、配送枠の有無で結果が変わることを検査する | 実際の外部受付と社内の記録が別々に確定する場合 |
 
