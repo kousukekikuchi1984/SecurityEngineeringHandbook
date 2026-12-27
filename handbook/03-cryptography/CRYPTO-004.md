@@ -14,6 +14,33 @@
 
 単位、通貨、宛先、版を含む記録と、承認者に見せた表示の対応を固定します。同じ金額で宛先だけが違う合成例を用意し、別の支払いに以前の承認を使えないことを確かめます。
 
+## 署名と鍵の共有を混同しない
+
+取引先が増え、配送した原本の作成元を各社が独立に確かめたいとします。検証する相手に新しい文書を発行する権限まで与えないことが条件です。
+
+矢印は「連携仕様を読む」から判断を進める順序です。
+
+```mermaid
+flowchart TD
+  A["連携仕様を読む"] --> B{"受信者が発行元を検証するか"}
+  B -->|はい| C["署名と信頼する公開鍵を確認"]
+  B -->|いいえ| D["必要な秘密の共有範囲を確認"]
+  C --> E["用途ごとに互換性を試す"]
+  D --> E
+```
+
+耐量子暗号の移行調査でも用途を分けます。NISTのFIPS 203は鍵カプセル化のML-KEM、204は署名のML-DSA、205は署名のSLH-DSAを規定します。鍵確立だけを更新しても既存文書の署名方式は変わりません。
+
+| 必要な機能 | 管理する情報 | 選択の根拠 |
+| --- | --- | --- |
+| 文書の署名 | 署名鍵と検証鍵 | 発行と検証の役割を分ける |
+| 共有秘密の確立 | 接続の鍵確立方式 | 通信相手との鍵を準備する |
+| 本文の保護 | データ暗号化用の鍵 | 内容と関連情報を保護する |
+
+### 移行台帳を二列に分ける
+
+接続に使うライブラリと文書を検証するアプリを別に記録します。採用候補が対応する形式で、旧文書の検証、新文書の検証、未対応形式の明示的な拒否を確認します。未対応を署名なしの成功に変えません。
+
 ## 確認問題
 
 署名の検証で、支払いの決裁権まで分かりますか。
@@ -22,11 +49,19 @@
 
 鍵と署名の関係だけでは役職は決まりません。鍵の持ち主と業務上の権限も確認します。
 
+### 応用問題
+
+公開鍵を文書に同封すれば発行元まで確定しますか？
+
+### 考え方
+
+その鍵を発行元に結び付ける信頼の根拠が必要です。事前に登録した鍵や検証した証明書との対応を調べます。
+
 ## 関連資料
 
 前提記事　[CRYPTO-003 共通鍵で守る保存データ](../../handbook/03-cryptography/CRYPTO-003.md)
 
-出典　[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)
+出典　[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)、[NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)、[NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)、[NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 業務例は[構成B](../../architectures/B.md)を基にした仮定です。[資料台帳](../../references/README.md#part-3)に確認日を記載しています。
 
