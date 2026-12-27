@@ -14,7 +14,7 @@
 | CRYPTO-004 | [公開鍵と署名](CRYPTO-004.md) | 公開鍵暗号、デジタル署名と鍵交換 | CRYPTO-003 | 誰が何を検証できるか説明する | M4 | Technical Review |
 | CRYPTO-005 | [証明書と信頼の起点](CRYPTO-005.md) | PKI、証明書の連鎖と名前 | CRYPTO-004 | 接続先の確認条件を列挙する | M4 | Technical Review |
 | CRYPTO-006 | [TLSの保証](CRYPTO-006.md) | 鍵交換、相手の認証、通信の保護 | CRYPTO-005 | 終端後に残るリスクを示す | M4 | Technical Review |
-| CRYPTO-007 | [パスワードの保存](CRYPTO-007.md) | ソルト、鍵導出関数（KDF）、照合コスト | CRYPTO-006 | 保存方式と更新条件を選ぶ | M4 | Technical Review |
+| CRYPTO-007 | [パスワードの保存](CRYPTO-007.md) | ソルト、鍵導出関数（KDF）、Argon2idの設定と移行 | CRYPTO-006 | 保存方式と更新条件を選ぶ | M4 | Technical Review |
 | CRYPTO-008 | [鍵のライフサイクル](CRYPTO-008.md) | KMS、HSM、ローテーションと廃棄 | CRYPTO-007 | 移行中の復号権限を設計する | M4 | Technical Review |
 
 [全体目次](../../CURRICULUM.md) · 章を移動　[02 通信経路とネットワーク](../../handbook/02-networking/README.md) · [04 主体とアクセス管理](../../handbook/04-identity/README.md)

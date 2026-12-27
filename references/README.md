@@ -155,7 +155,7 @@
 | [CRYPTO-004](../handbook/03-cryptography/CRYPTO-004.md) | 公開鍵暗号、デジタル署名と鍵交換 | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)、[OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html) |
 | [CRYPTO-005](../handbook/03-cryptography/CRYPTO-005.md) | PKI、証明書の連鎖と名前 | [RFC 9525](https://www.rfc-editor.org/rfc/rfc9525)、[RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
 | [CRYPTO-006](../handbook/03-cryptography/CRYPTO-006.md) | 鍵交換、相手の認証、通信の保護 | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
-| [CRYPTO-007](../handbook/03-cryptography/CRYPTO-007.md) | ソルト、鍵導出関数（KDF）、照合コスト | [OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) |
+| [CRYPTO-007](../handbook/03-cryptography/CRYPTO-007.md) | ソルト、鍵導出関数（KDF）、照合コスト、Argon2idなどの推奨設定と移行 | [OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) |
 | [CRYPTO-008](../handbook/03-cryptography/CRYPTO-008.md) | KMS、HSM、ローテーションと廃棄 | [OWASP Key Management](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)、[OWASP Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) |
 
 ## part-4
