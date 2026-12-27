@@ -8,6 +8,8 @@
 | [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) | オンライン版 | 2026-12-26 | 権限を要求ごとに確認する推奨。構成A、Bの設計に使用 |
 | [NIST Incident Response Recommendations](https://csrc.nist.gov/pubs/sp/800/61/r3/final) | SP 800-61 Rev. 3 | 2026-12-26 | 第12章の範囲を検討するため概要を参照 |
 
+[補論「サイバー犯罪の経済学」の参考文献](../docs/cybercrime-economics.md#参考文献)には、取引記録、司法資料、被害統計など23件を収録しています。2026年12月27日に執筆担当のCodexが調査し、集計対象と推定上の制約を本文に記しました。独立レビューは未了です。
+
 追加時には記事ID、主張、発行元、URLと節番号、版、確認日、確認者、状態（未確認・照合済み・再確認が必要）を記します。更新された資料は差分を確認し、影響する記事を再レビューに戻します。
 
 ## FUND-001 資産と保護の目的
