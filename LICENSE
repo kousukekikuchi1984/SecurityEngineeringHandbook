@@ -1,0 +1,14 @@
+Security Engineering Handbook
+Copyright (c) 2026 Kousuke Kikuchi and contributors
+
+Unless otherwise noted, original material is licensed by type.
+
+CC BY 4.0 (LICENSE-CC-BY-4.0)
+  Text, figures, tables, diagram sources including Mermaid, exercises,
+  solutions, and other educational and editorial material.
+
+MIT (LICENSE-MIT)
+  Software examples including code and configuration snippets in the
+  text, samples/, scripts/, CI workflows, and project configuration.
+
+Third-party material retains its own terms. See NOTICE.md for details.

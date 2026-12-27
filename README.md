@@ -29,4 +29,8 @@ Webアプリの開発経験があれば始められます。セキュリティ�
 
 [ロードマップ](ROADMAP.md) · [執筆手順と検査](CONTRIBUTING.md) · [資料台帳](references/README.md) · [安全上の報告](SECURITY.md)
 
-ライセンスと公開条件は未決定です。
+## ライセンス
+
+本書の文章、図表、演習、解答には [CC BY 4.0](LICENSE-CC-BY-4.0) を、サンプルコードと開発用スクリプト、CI 設定には [MIT License](LICENSE-MIT) を適用します。第三者の資料には各権利者の条件が適用されます。
+
+[適用範囲](LICENSE)と[出典の表示例、AI の利用方針、免責事項](NOTICE.md)をご覧ください。
