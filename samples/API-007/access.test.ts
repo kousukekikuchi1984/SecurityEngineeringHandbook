@@ -33,6 +33,8 @@ for (const [name, session, row] of [
   ['担当外', actor, { ...invoice, reviewer: '蓮' }],
   ['自己承認', actor, { ...invoice, owner: '樹' }],
   ['所属未確定', { ...actor, tenant: '' }, invoice],
+  ['登録者未確定', actor, { ...invoice, owner: '' }],
+  ['担当者未確定', actor, { ...invoice, reviewer: '' }],
 ] as const) {
   test(name + 'では原本も予約も変更しない', () => {
     const target = { ...row }
