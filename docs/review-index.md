@@ -57,7 +57,7 @@
 | --- | --- | --- | --- |
 | [CRYPTO-001 暗号の目的](../handbook/03-cryptography/CRYPTO-001.md) | NET-009 | 可逆性と必要な秘密を比べる | Technical Review |
 | [CRYPTO-002 乱数の用途](../handbook/03-cryptography/CRYPTO-002.md) | CRYPTO-001 | 用途に適した乱数源を選ぶ | Technical Review |
-| [CRYPTO-003 共通鍵で守る通信](../handbook/03-cryptography/CRYPTO-003.md) | CRYPTO-002 | 既存ライブラリの入力条件を確認する | Technical Review |
+| [CRYPTO-003 共通鍵で守る保存データ](../handbook/03-cryptography/CRYPTO-003.md) | CRYPTO-002 | 既存ライブラリの入力条件を確認する | Technical Review |
 | [CRYPTO-004 公開鍵と署名](../handbook/03-cryptography/CRYPTO-004.md) | CRYPTO-003 | 誰が何を検証できるか説明する | Technical Review |
 | [CRYPTO-005 証明書と信頼の起点](../handbook/03-cryptography/CRYPTO-005.md) | CRYPTO-004 | 接続先の確認条件を列挙する | Technical Review |
 | [CRYPTO-006 TLSの保証](../handbook/03-cryptography/CRYPTO-006.md) | CRYPTO-005 | 終端後に残るリスクを示す | Technical Review |
