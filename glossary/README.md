@@ -73,6 +73,8 @@
 | ハニーポット | Honeypot | 接続や操作を観測するためのおとりのシステム | [IR-002](../handbook/12-incident-response/IR-002.md#ディセプション技術で何を検知できるか) |
 | 目標復旧時間 | Recovery Time Objective (RTO) | 業務を再開するまでの時間の目標 | [IR-005](../handbook/12-incident-response/IR-005.md) |
 | 目標復旧時点 | Recovery Point Objective (RPO) | どの時点までの記録を復元するかの目標 | [IR-005](../handbook/12-incident-response/IR-005.md) |
+| サイバーレジリエンス | Cyber resiliency | 侵害や障害を予見し、持ちこたえ、回復し、経験に応じて適応する力 | [IR-005](../handbook/12-incident-response/IR-005.md#サイバーレジリエンス) |
+| 縮退運転 | Degraded operation | 機能や対象を絞って重要な業務を継続する運転方法 | [IR-005](../handbook/12-incident-response/IR-005.md#サイバーレジリエンス) |
 | 検索拡張生成 | Retrieval-Augmented Generation (RAG) | 検索で得た資料を回答の生成に使う方式 | [AI-002](../handbook/13-ai-security/AI-002.md) |
 | ガバナンス | Governance | 方針の決定と監督に関する責任の仕組み | [ORG-003](../handbook/14-organizational-security/ORG-003.md) |
 
