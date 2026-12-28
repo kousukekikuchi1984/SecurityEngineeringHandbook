@@ -158,6 +158,7 @@
 * [用語集の初期索引](glossary/README.md)
 * [攻撃辞典](attack-catalog/README.md)
 * [公式報告から学ぶ](case-studies/README.md)
+* [基礎の到達度を確かめる](docs/coverage.md)
 * [防御策から探す](docs/controls.md)
 * [資料台帳](references/README.md)
 * [教材とコードを再利用する方へ](NOTICE.md)

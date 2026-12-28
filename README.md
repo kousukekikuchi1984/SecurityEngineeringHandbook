@@ -14,6 +14,7 @@ Webアプリの開発経験があれば始められます。セキュリティ�
 
 - 技術やプロトコルは[章別のテーマ](CURRICULUM.md)、システムの構成は[5つの設計図](architectures/README.md)から探せます。
 - [攻撃の対象](attack-catalog/README.md#対象別)・[被害の種類](attack-catalog/README.md#影響別)・[原因](attack-catalog/README.md#原因別)から関連記事を引けます。
+- [基礎の到達度を確かめる](docs/coverage.md)では、外部標準や設計原則に沿って復習できます。
 - [防御策](docs/controls.md)・[公表された事故の事例研究](case-studies/README.md)・[演習](exercises/README.md)にも入口を設けています。
 - [補論「サイバー犯罪の経済学」](docs/cybercrime-economics.md)では、犯罪市場が成り立つ理由と防御投資の効果を、公開された取引記録や被害統計から考えます。
 

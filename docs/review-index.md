@@ -15,7 +15,7 @@
 | [FUND-005 攻撃面と侵害範囲](../handbook/00-fundamentals/FUND-005.md) | FUND-004 | 到達可能な資産と範囲外の資産を分ける | Technical Review |
 | [FUND-006 守り続ける条件](../handbook/00-fundamentals/FUND-006.md) | FUND-005 | 業務要件を検査可能な条件に直す | Technical Review |
 | [FUND-007 必要な権限の絞り方](../handbook/00-fundamentals/FUND-007.md) | FUND-006 | 主体ごとに不要な操作を除く | Technical Review |
-| [FUND-008 障害に強い設計](../handbook/00-fundamentals/FUND-008.md) | FUND-007 | 設計段階で利便性と拒否時の損失を比較する | Technical Review |
+| [FUND-008 障害に強い設計](../handbook/00-fundamentals/FUND-008.md) | FUND-007 | 設計段階で利便性と拒否時の損失を比較する | Draft |
 
 [FUND-001](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/16) · [FUND-002](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/17) · [FUND-003](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/18) · [FUND-004](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/19) · [FUND-005](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/20) · [FUND-006](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/21) · [FUND-007](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/22) · [FUND-008](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook/pull/23)
 
@@ -100,14 +100,14 @@
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
-| [API-001 入力契約](../handbook/06-api-security/API-001.md) | WEB-007, OS-007 | 更新可能な項目を限定する | Technical Review |
+| [API-001 入力契約](../handbook/06-api-security/API-001.md) | WEB-007, OS-007 | 更新可能な項目を限定する | Draft |
 | [API-002 SQLの命令と値](../handbook/06-api-security/API-002.md) | API-001 | 値が命令に混ざらないテストを書く | Technical Review |
 | [API-003 解釈器への受け渡し](../handbook/06-api-security/API-003.md) | API-002 | 解釈箇所を減らす実装を選ぶ | Technical Review |
 | [API-004 パスの解決](../handbook/06-api-security/API-004.md) | API-003 | 許可範囲外の参照を拒む条件を書く | Technical Review |
-| [API-005 サーバーからの接続](../handbook/06-api-security/API-005.md) | API-004 | 接続先の制約と監視点を決める | Technical Review |
+| [API-005 サーバーからの接続](../handbook/06-api-security/API-005.md) | API-004 | 接続先の制約と監視点を決める | Draft |
 | [API-006 復元処理と実行権限](../handbook/06-api-security/API-006.md) | API-005 | 原因と実行主体の能力を分ける | Technical Review |
-| [API-007 認可漏れ](../handbook/06-api-security/API-007.md) | API-006 | 対象と機能の拒否テストを書く | Technical Review |
-| [API-008 資源の予算](../handbook/06-api-security/API-008.md) | API-007 | 費用の高い操作に上限を設ける | Technical Review |
+| [API-007 認可漏れ](../handbook/06-api-security/API-007.md) | API-006 | 対象と機能の拒否テストを書く | Draft |
+| [API-008 資源の予算](../handbook/06-api-security/API-008.md) | API-007 | 費用の高い操作に上限を設ける | Draft |
 | [API-009 二重処理の防止](../handbook/06-api-security/API-009.md) | API-008 | 再送時の不変条件を定める | Technical Review |
 | [API-010 呼び出し単位](../handbook/06-api-security/API-010.md) | API-009 | 検査を適用する単位を比べる | Technical Review |
 | [API-011 継続接続と通知](../handbook/06-api-security/API-011.md) | API-010 | 再認証と再送処理の要件を分ける | Technical Review |
@@ -119,7 +119,7 @@
 
 | 本文 | 前提 | 何を確認するか | 執筆状態 |
 | --- | --- | --- | --- |
-| [DATA-001 分類と保持期間](../handbook/07-data-security/DATA-001.md) | API-012 | 収集、複製、削除の台帳を作る | Technical Review |
+| [DATA-001 分類と保持期間](../handbook/07-data-security/DATA-001.md) | API-012 | 収集、複製、削除の台帳を作る | Draft |
 | [DATA-002 行へのアクセス](../handbook/07-data-security/DATA-002.md) | DATA-001 | 企業別の読み書きを検証する | Technical Review |
 | [DATA-003 更新の整合性](../handbook/07-data-security/DATA-003.md) | DATA-002 | 並行更新の期待結果を書く | Technical Review |
 | [DATA-004 複製先の保護](../handbook/07-data-security/DATA-004.md) | DATA-003 | 閲覧可能な主体を洗い出す | Technical Review |
@@ -159,7 +159,7 @@
 | [SC-002 依存先の決定](../handbook/10-supply-chain/SC-002.md) | SC-001 | 取得元と固定対象を点検する | Technical Review |
 | [SC-003 ビルドの信頼境界](../handbook/10-supply-chain/SC-003.md) | SC-002 | 未審査の入力から秘密を隔離する | Technical Review |
 | [SC-004 配備の身元](../handbook/10-supply-chain/SC-004.md) | SC-003 | 短期権限を渡す条件を定める | Technical Review |
-| [SC-005 構成の追跡](../handbook/10-supply-chain/SC-005.md) | SC-004 | 影響する版と更新先を絞る | Technical Review |
+| [SC-005 構成の追跡](../handbook/10-supply-chain/SC-005.md) | SC-004 | 影響する版と更新先を絞る | Draft |
 | [SC-006 検査の選択](../handbook/10-supply-chain/SC-006.md) | SC-005 | 検査で見えない範囲を挙げる | Technical Review |
 | [SC-007 成果物の検証](../handbook/10-supply-chain/SC-007.md) | SC-006 | 配備を止める条件を記述する | Technical Review |
 
@@ -213,7 +213,7 @@
 | --- | --- | --- | --- |
 | [ORG-001 人への働きかけ](../handbook/14-organizational-security/ORG-001.md) | IR-006 | 別経路で確認する手順を選ぶ | Technical Review |
 | [ORG-002 内部者と物理的境界](../handbook/14-organizational-security/ORG-002.md) | ORG-001 | 権限を見直す時点を挙げる | Technical Review |
-| [ORG-003 組織の意思決定](../handbook/14-organizational-security/ORG-003.md) | ORG-002 | 承認者と実施者の責務を整理する | Technical Review |
+| [ORG-003 組織の意思決定](../handbook/14-organizational-security/ORG-003.md) | ORG-002 | 承認者と実施者の責務を整理する | Draft |
 | [ORG-004 脆弱性の受付](../handbook/14-organizational-security/ORG-004.md) | ORG-003 | 報告から修正確認までを設計する | Technical Review |
 
 ## 15 事例研究と総合演習
