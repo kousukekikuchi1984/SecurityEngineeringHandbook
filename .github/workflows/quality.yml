@@ -15,3 +15,20 @@ jobs:
           node-version: 24
       - run: npm ci --ignore-scripts
       - run: npm test
+  gitbook:
+    needs: quality
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    concurrency:
+      group: gitbook-production
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: node scripts/check-gitbook.mjs
