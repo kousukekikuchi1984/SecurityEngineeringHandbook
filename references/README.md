@@ -345,3 +345,16 @@
 | [LAB-001](../handbook/15-synthesis/LAB-001.md) | 公式報告の事実と架空構成への類推 | [GitHub October 21 post-incident analysis](https://github.blog/news-insights/company-news/oct21-post-incident-analysis/) |
 | [LAB-002](../handbook/15-synthesis/LAB-002.md) | 新しい連携先を追加する変更案 | [OWASP Multi-Tenant Security](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) |
 | [LAB-003](../handbook/15-synthesis/LAB-003.md) | 合成ログと企業別の影響 | [NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)、[NIST SP 800-34 Rev.1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf) |
+
+## 基礎範囲の照合と追加演習
+
+2026年12月29日に執筆担当のCodexが[照合表](../docs/coverage.md)の各行に記した資料の該当分類と、以下の範囲を確認しました。版の指定がないものは同日のオンライン版です。照合済みの範囲は分類と概念です。事例、期限、確率、採点は教材独自の仮定で、独立レビューは未実施です。
+
+| 記事 | 発行元と参照箇所 | 照合した内容 |
+| --- | --- | --- |
+| FUND-008 | [Saltzer・Schroeder 1975年 Section I](https://web.mit.edu/Saltzer/www/publications/protection/Basic.html) | 八つの設計原則 |
+| API-001、API-005、API-008 | OWASP API Security 2023 [API9](https://owasp.org/API-Security/editions/2023/en/0xa9-improper-inventory-management/)、[API10](https://owasp.org/API-Security/editions/2023/en/0xaa-unsafe-consumption-of-apis/)、[API6](https://owasp.org/API-Security/editions/2023/en/0xa6-unrestricted-access-to-sensitive-business-flows/) | 旧版の管理、外部応答の検証、業務機能の過剰利用 |
+| API-007 | [OWASP Transaction Authorization 1.1、2.6](https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html) | 重要な取引内容の確認と変更の防止 |
+| DATA-001 | [NIST IR 8053、2015年版](https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf) | 再識別の可能性と軽減策 |
+| SC-005 | FIRST [CVSS 4.0 Base](https://www.first.org/cvss/v4.0/specification-document)、[EPSS](https://www.first.org/epss/)、[CISA KEV 公開データの説明](https://github.com/cisagov/kev-data) | 技術的深刻度、30日間の推定、悪用実績の違い |
+| ORG-003 | [NIST CSF 2.0 ID.RA-05](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) | 可能性と影響を使ったリスク判断。費用の計算式は本書の例 |

@@ -77,5 +77,8 @@
 | 縮退運転 | Degraded operation | 機能や対象を絞って重要な業務を継続する運転方法 | [IR-005](../handbook/12-incident-response/IR-005.md#サイバーレジリエンス) |
 | 検索拡張生成 | Retrieval-Augmented Generation (RAG) | 検索で得た資料を回答の生成に使う方式 | [AI-002](../handbook/13-ai-security/AI-002.md) |
 | ガバナンス | Governance | 方針の決定と監督に関する責任の仕組み | [ORG-003](../handbook/14-organizational-security/ORG-003.md) |
+| 脆弱性の識別子 | CVE ID | 個別の脆弱性について製品の告知と手元の台帳を照合する番号 | [SC-005](../handbook/10-supply-chain/SC-005.md) |
+| 弱点の分類 | CWE | 認可の欠落など、問題の種類を表す共通の分類 | [SC-005](../handbook/10-supply-chain/SC-005.md) |
+| 再識別 | Re-identification | 加工した情報から、他の情報との照合などで個人を再び特定すること | [DATA-001](../handbook/07-data-security/DATA-001.md) |
 
 [全体目次](../CURRICULUM.md)
