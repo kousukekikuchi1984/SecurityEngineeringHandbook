@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Security Engineering Handbook
+  structure:
+    - type: space
+      key: space-handbook
+      title: Security Engineering Handbook
+      path: v1-0-0
+      default: true
+      content:
+        directory: ./
+        language: ja
