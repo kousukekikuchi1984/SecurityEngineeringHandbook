@@ -132,4 +132,26 @@ flowchart TD
 
 参考資料　[OWASP Multi-Tenant Security Cheat Sheet の企業の識別と分離](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)、[OWASP Authorization Cheat Sheet の要求ごとの権限確認と試験](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
 
+## Lab 05　役割に担当範囲を加える
+
+承認者という役割を持つ葵に、一件だけ代行を任せます。役割だけで判定した結果と、担当・企業・期限を加えた結果を比べてください。
+
+Node.js 24 と Bash を使います。 [教材リポジトリ](https://github.com/kousukekikuchi1984/SecurityEngineeringHandbook)のルートで実行します。
+
+```bash
+bash samples/Lab05/test.sh
+```
+
+[lab.test.mjs](../samples/Lab05/lab.test.mjs) · [test.sh](../samples/Lab05/test.sh)
+
+### 観測結果と解答
+
+役割だけを見る簡略モデルは、他社や期限切れにも許可を返します。二つ目のモデルは役割に加え、企業の一致、本人以外の起票、担当、期限をすべて要求します。
+
+### 条件を変えて考える
+
+役割を閲覧者に変え、ほかの条件を満たしたらどうなりますか。担当の指定だけでは承認権限を与えられません。どの属性をどの台帳から得るかも説明してください。
+
+**採点**　役割の必要性、担当条件、自己承認の禁止に各1点。RBACそのものの限界を示す実験ではなく、単一の役割だけで決める規則との比較です。
+
 [演習一覧](README.md) · [全体目次](../CURRICULUM.md)
