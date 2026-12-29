@@ -358,3 +358,13 @@
 | DATA-001 | [NIST IR 8053、2015年版](https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf) | 再識別の可能性と軽減策 |
 | SC-005 | FIRST [CVSS 4.0 Base](https://www.first.org/cvss/v4.0/specification-document)、[EPSS](https://www.first.org/epss/)、[CISA KEV 公開データの説明](https://github.com/cisagov/kev-data) | 技術的深刻度、30日間の推定、悪用実績の違い |
 | ORG-003 | [NIST CSF 2.0 ID.RA-05](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) | 可能性と影響を使ったリスク判断。費用の計算式は本書の例 |
+
+## Lab 01
+
+2026年12月29日に執筆担当のCodexが[第01章の実験](../exercises/part-1.md)について Linux man-pages オンライン版を照合しました。OS-004 と OS-007 の補足です。独立レビューは未実施です。
+
+| 資料 | 照合済みの範囲 |
+| --- | --- |
+| [path_resolution(7) Step 2](https://man7.org/linux/man-pages/man7/path_resolution.7.html) | 経路上のディレクトリの検索 |
+| [rename(2) ERRORS](https://man7.org/linux/man-pages/man2/rename.2.html) | 親に対する書き込みや検索の権限不足 |
+| [chmod(2) DESCRIPTION](https://man7.org/linux/man-pages/man2/chmod.2.html) | 所有者によるモード変更 |
