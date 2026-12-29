@@ -12,6 +12,7 @@ Webアプリの開発経験があれば始められます。セキュリティ�
 
 ## 調べたいことから探す
 
+- [実践編　16の実験](exercises/labs.md)から、手元の環境で試せる課題を選べます。
 - 技術やプロトコルは[章別のテーマ](CURRICULUM.md)、システムの構成は[5つの設計図](architectures/README.md)から探せます。
 - [攻撃の対象](attack-catalog/README.md#対象別)・[被害の種類](attack-catalog/README.md#影響別)・[原因](attack-catalog/README.md#原因別)から関連記事を引けます。
 - [基礎の到達度を確かめる](docs/coverage.md)では、外部標準や設計原則に沿って復習できます。

@@ -134,6 +134,7 @@
   * [公開報告の読み解き](handbook/15-synthesis/LAB-001.md)
   * [請求書サービスの設計審査](handbook/15-synthesis/LAB-002.md)
   * [復旧の机上演習](handbook/15-synthesis/LAB-003.md)
+* [実践編　16の実験](exercises/labs.md)
 * [演習の選び方](exercises/README.md)
   * [設計演習01　企業追加時の権限表](exercises/tenant.md)
   * [章末演習　読み取り専用処理の権限を棚卸しする](exercises/part-1.md)
